@@ -1,0 +1,1024 @@
+<!doctype html><html data-theme="light"><head><meta charset=utf8><meta name="description" content="Play-based, PYP-inspired ideas for ages 2–5 by Miss Caroline."><meta name="author" content="Kerlijne Stessens"><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>The Inquiry Den</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Lexend:wght@300;400;500;600&display=swap">
+<style>
+/* Layout: a rainbow-stacker hero (one arc per transdisciplinary theme), then theme blocks, age bands, a sample tagged resource and a note from the teacher. */
+:root{
+  --bg:#FFFFFF; --surface:#FFFFFF; --ink:#1E2A44; --muted:#4F5B75; --line:#E3E9F0; --sun:#FFF3CC; --sky:#E8F5FD;
+  --accent:#E8453C; --accent-ink:#FFFFFF;
+  --t-who:#E8453C; --t-where:#F28C1E; --t-express:#F2BF12; --t-world:#2E9E65; --t-organize:#1D8FD6; --t-planet:#7A4FCF; --t-lang:#0E9C93;
+  --tint:.2;
+  --display:"Baloo 2","Trebuchet MS","Segoe UI",system-ui,sans-serif;
+  --body:"Lexend","Segoe UI",system-ui,-apple-system,sans-serif;
+  --r:18px;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#151A33; --surface:#1F2546; --ink:#F4F6FB; --muted:#BAC2DA; --line:#343C66; --sun:#2B2558; --sky:#1A2042;
+  --accent:#FF6B60; --accent-ink:#151A33;
+  --t-who:#FF6B60; --t-where:#FFA14A; --t-express:#FFD43B; --t-world:#4FD18E; --t-organize:#4DB5F5; --t-planet:#B08CFF; --t-lang:#3CCFC2;
+  color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --bg:#151A33; --surface:#1F2546; --ink:#F4F6FB; --muted:#BAC2DA; --line:#343C66; --sun:#2B2558; --sky:#1A2042;
+  --accent:#FF6B60; --accent-ink:#151A33;
+  --t-who:#FF6B60; --t-where:#FFA14A; --t-express:#FFD43B; --t-world:#4FD18E; --t-organize:#4DB5F5; --t-planet:#B08CFF; --t-lang:#3CCFC2;
+  color-scheme:dark;
+}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.65;font-weight:400}
+h1,h2,h3{font-family:var(--display);line-height:1.1;margin:0;text-wrap:balance}
+p{margin:0}
+a{color:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+section{padding-block:clamp(48px,7vw,88px)}
+.eyebrow{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--muted)}
+.section-head{display:grid;gap:10px;max-width:640px;margin-bottom:32px}
+.section-head h2{font-size:clamp(1.9rem,4vw,2.6rem)}
+.section-head p{color:var(--muted)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+
+/* header */
+header{padding-block:18px;border-bottom:1px solid var(--line);background:var(--surface)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none}
+.logo svg{width:44px;height:30px;flex:none}
+.logo b{font-family:var(--display);font-size:1.45rem;font-weight:800;line-height:1}
+.logo small{display:block;font-size:.75rem;color:var(--muted);font-weight:500;margin-top:2px}
+nav ul{display:flex;gap:4px;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+nav a{display:block;padding:8px 12px;border-radius:999px;text-decoration:none;font-size:.92rem;font-weight:500;color:var(--muted)}
+nav a:hover{background:var(--bg);color:var(--ink)}
+
+#mode{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:2px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;flex:none}
+#mode svg{width:20px;height:20px}
+#mode .moon{display:none}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) #mode .sunicon{display:none}:root:not([data-theme="light"]) #mode .moon{display:block}}
+:root[data-theme="dark"] #mode .sunicon{display:none}:root[data-theme="dark"] #mode .moon{display:block}
+.head-right{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+
+/* theme page */
+.see{justify-self:start;margin-top:4px;font-weight:600;text-decoration:none;padding:8px 16px;border-radius:999px;background:var(--c);color:#fff}
+.see:hover{filter:brightness(1.08)}
+#theme-view{--tc:var(--t-who)}
+.unit{display:grid;gap:0;margin-bottom:56px;padding-block:0}
+.about-hero{background:linear-gradient(180deg,var(--sun),var(--bg))}
+.about-hero .wrap{display:grid;grid-template-columns:auto 1fr;gap:clamp(24px,5vw,56px);align-items:center;padding-block:clamp(36px,6vw,72px)}
+.ah-photo .ph-ring{display:grid;place-items:center;width:clamp(150px,22vw,220px);aspect-ratio:1;border-radius:50%;background:conic-gradient(var(--t-who) 0 60deg,var(--t-where) 0 120deg,var(--t-express) 0 180deg,var(--t-world) 0 240deg,var(--t-organize) 0 300deg,var(--t-planet) 0);padding:8px}
+.ah-photo .ph-ring span{display:grid;place-items:center;width:100%;height:100%;border-radius:50%;background:var(--surface);color:var(--muted);font-weight:600}
+.ah-photo .ph-ring img{width:100%;height:100%;border-radius:50%;object-fit:cover}
+.ah-text{display:grid;gap:14px;min-width:0}
+.ah-text h1{font-size:clamp(2.4rem,6vw,3.8rem);font-weight:800}
+.ah-name{font-weight:600;color:var(--muted)}
+.ah-lead{font-size:1.1rem;max-width:58ch}
+.btn[aria-disabled="true"]{opacity:.55;pointer-events:none}
+mark.todo{background:color-mix(in srgb,var(--t-express) 45%,var(--surface));color:var(--ink);padding:1px 6px;border-radius:6px;font-weight:600}
+.about-col{display:grid;gap:44px;max-width:760px}
+.lang-chips{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:10px}
+.lang-chips li{display:flex;gap:8px;align-items:baseline;padding:8px 14px;border-radius:999px;background:var(--surface);border:2px solid var(--t-lang)}
+.lang-chips span{font-size:.85rem;color:var(--muted)}
+.about-contact{max-width:65ch}
+.about-main{display:grid;gap:44px;min-width:0}
+.about-block{display:grid;gap:12px;max-width:65ch}
+.about-block h2{font-size:clamp(1.7rem,3.5vw,2.2rem)}
+.about-block p{color:var(--ink)}
+.beliefs{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.beliefs li{padding:12px 16px;border-radius:12px;background:var(--surface);border:1px solid var(--line);border-left:6px solid var(--accent)}
+.beliefs li:nth-child(2){border-left-color:var(--t-where)}.beliefs li:nth-child(3){border-left-color:var(--t-express)}.beliefs li:nth-child(4){border-left-color:var(--t-world)}.beliefs li:nth-child(5){border-left-color:var(--t-organize)}
+.about-side{display:grid;gap:18px;min-width:0}
+.side-card{display:grid;gap:10px;padding:22px;border-radius:var(--r);background:var(--surface);border:1px solid var(--line)}
+.side-card h3{font-size:1.3rem}
+.timeline{list-style:none;margin:0;padding:0 0 0 16px;display:grid;gap:14px;border-left:3px solid var(--line)}
+.timeline li{position:relative;display:grid;gap:2px}
+.timeline li::before{content:"";position:absolute;left:-23px;top:6px;width:11px;height:11px;border-radius:50%;background:var(--accent);box-shadow:0 0 0 3px var(--surface)}
+.timeline span,.langs span{font-size:.88rem;color:var(--muted)}
+.langs{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.langs li{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.contact-line{font-weight:600}
+@media (max-width:860px){.about-grid{grid-template-columns:1fr}}
+@media (max-width:620px){.about-hero .wrap{grid-template-columns:1fr}}
+.rc-hero{background:linear-gradient(180deg,color-mix(in srgb,var(--t-where) 14%,var(--bg)),var(--bg))}
+.rc-hero .wrap{display:grid;gap:12px;padding-block:clamp(36px,6vw,64px)}
+.rc-hero h1{font-size:clamp(2.2rem,5.5vw,3.4rem);font-weight:800;max-width:20ch}
+.rc-lead{font-size:1.1rem;max-width:60ch}
+.rc-col{display:grid;gap:44px;max-width:860px}
+.rc-pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+.rc-card{display:grid;gap:10px;align-content:start;padding:22px;border-radius:var(--r);background:var(--surface);border:1px solid var(--line);border-top:8px solid var(--rc)}
+.rc-art{display:grid;place-items:center;aspect-ratio:4/3;border-radius:14px;border:2px dashed color-mix(in srgb,var(--rc) 55%,var(--line));background:color-mix(in srgb,var(--rc) 8%,var(--surface));color:var(--muted);font-weight:600;text-align:center}
+.rc-card h2{font-size:1.7rem}
+.rc-tag{margin:-6px 0 0;font-weight:700;color:var(--rc)}
+.rc-chips{list-style:none;margin:4px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.rc-chips li{padding:5px 12px;border-radius:999px;font-size:.85rem;font-weight:600;background:color-mix(in srgb,var(--rc) 14%,var(--surface))}
+.rc-story{display:grid;gap:2px;padding:14px 18px;border-radius:12px;border:2px dashed var(--line);background:var(--surface)}
+.rc-story span{color:var(--muted);font-size:.92rem}
+.rc-copy{font-size:.85rem;color:var(--muted)}
+@media (max-width:700px){.rc-pair{grid-template-columns:1fr}}
+.goal-desc{color:var(--muted);max-width:60ch}
+button.btn{font:inherit;cursor:pointer}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.nav-search{display:grid;place-items:center;width:40px;height:40px;border-radius:50%;border:2px solid var(--line);background:var(--surface);color:var(--ink);flex:none}
+.nav-search svg{width:18px;height:18px}
+.nav-search:hover{border-color:var(--ink)}
+.search-form{display:flex;gap:10px;flex-wrap:wrap;max-width:640px}
+.search-form input{flex:1 1 220px;min-width:0;font:inherit;font-size:1rem;padding:12px 18px;border-radius:999px;border:2px solid var(--line);background:var(--surface);color:var(--ink)}
+.search-form input:focus{outline:none;border-color:var(--accent)}
+.home-search{margin-top:6px}
+.search-hero{--tc:var(--accent);background:color-mix(in srgb,var(--accent) 12%,var(--bg));border-bottom:10px solid var(--accent)}
+.topic-row{display:grid;gap:10px;margin-bottom:18px}
+.topic-chips{display:flex;flex-wrap:wrap;gap:8px}
+.topic-chips button{font:inherit;font-size:.9rem;font-weight:600;padding:8px 16px;border-radius:999px;border:2px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.topic-chips button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.result-count{color:var(--muted);margin-bottom:16px}
+.comments{display:grid;gap:12px;margin-top:22px;padding-top:20px;border-top:1px solid var(--line)}
+.c-head{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.c-head h3{font-size:1.3rem}
+.soon-pill{font-size:.72rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;padding:3px 10px;border-radius:999px;background:var(--bg);border:1.5px solid var(--line);color:var(--muted)}
+.c-intro,.c-empty{color:var(--muted);font-size:.92rem}
+.c-form{display:grid;gap:10px;padding:16px;border-radius:14px;background:var(--bg);border:1px solid var(--line)}
+.c-row{display:grid;gap:4px}
+.c-row label{font-size:.82rem;font-weight:600}
+.c-form input,.c-form textarea{font:inherit;font-size:.95rem;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--surface);color:var(--ink);resize:vertical}
+.c-form .btn{justify-self:start;font:inherit;font-weight:600;cursor:not-allowed;opacity:.55}
+.c-form :disabled{cursor:not-allowed}
+.open-theme{justify-self:start;font-weight:600;color:var(--tc);text-decoration:none}
+.open-theme:hover{text-decoration:underline}
+.keylang{display:grid;gap:8px;padding:14px 16px;border-radius:12px;background:color-mix(in srgb,var(--t-lang) 10%,var(--surface));border:1px solid color-mix(in srgb,var(--t-lang) 40%,var(--line))}
+.keylang h4{margin:0;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.keylang .words{display:flex;flex-wrap:wrap;gap:6px}
+.keylang .words span{font-size:.85rem;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--surface);border:1.5px solid var(--t-lang)}
+.keylang .frames{margin:0;padding:0;list-style:none;display:grid;gap:4px;font-family:var(--display);font-weight:700;font-size:1.08rem}
+.inq{padding:14px 18px;border-radius:12px;border:2px dashed var(--t-world);background:color-mix(in srgb,var(--t-world) 10%,var(--surface))}
+.tips-link{display:grid;gap:6px;padding:22px 24px;border-radius:var(--r);text-decoration:none;color:var(--ink);background:color-mix(in srgb,var(--t-lang) 12%,var(--surface));border:2px solid var(--t-lang);max-width:720px}
+.tips-link b{font-family:var(--display);font-size:1.4rem;line-height:1.15}
+.tips-link span:last-child{color:var(--muted)}
+.tips-link:hover{background:color-mix(in srgb,var(--t-lang) 20%,var(--surface))}
+.lang-teaser{background:color-mix(in srgb,var(--t-lang) 12%,var(--bg))}
+.lang-teaser .wrap{display:grid;grid-template-columns:1fr auto;gap:32px;align-items:center}
+.lt-text{display:grid;gap:12px;max-width:62ch;min-width:0}
+.lt-text h2{font-size:clamp(2rem,4.5vw,2.8rem)}
+.lt-text p{color:var(--ink)}
+.lt-btn{background:var(--t-lang);border-color:var(--t-lang);color:#fff}
+.lt-art{width:220px;height:auto}
+@media (max-width:700px){.lang-teaser .wrap{grid-template-columns:1fr}.lt-art{width:160px}}
+.tile-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
+.tile{display:flex;flex-direction:column;text-align:left;font:inherit;color:inherit;padding:0;margin:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;cursor:pointer;transition:transform .15s,box-shadow .15s,border-color .15s;min-width:0}
+.tile:hover{transform:translateY(-3px);border-color:var(--tc);box-shadow:0 14px 28px -18px color-mix(in srgb,var(--tc) 70%,transparent)}
+.tile:focus-visible{outline:3px solid var(--tc);outline-offset:3px}
+.thumb{position:relative;display:block;aspect-ratio:16/10;background:color-mix(in srgb,var(--tc) 16%,var(--surface));overflow:hidden}
+.thumb:has(img){background:#FFFFFF}
+.thumb img{display:block;width:100%;height:100%;object-fit:contain;padding:6px}
+.ph{position:absolute;inset:0;display:grid;place-items:center}
+.ph svg{width:34%;height:auto;fill:color-mix(in srgb,var(--tc) 70%,var(--surface));stroke:color-mix(in srgb,var(--tc) 70%,var(--surface))}
+.t-badge{position:absolute;top:10px;left:10px;display:inline-flex;align-items:center;gap:5px;font-size:.72rem;font-weight:600;padding:4px 9px;border-radius:999px;background:var(--ink);color:var(--bg)}
+.t-badge svg{width:12px;height:12px}
+.tile-body{display:flex;flex-direction:column;gap:6px;padding:14px 16px 16px;flex:1}
+.tile-title{font-family:var(--display);font-weight:700;font-size:1.22rem;line-height:1.15}
+.tile-sum{font-size:.86rem;color:var(--muted);display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.mini{display:flex;flex-wrap:wrap;gap:5px;margin-top:auto;padding-top:6px}
+.mini span{font-size:.72rem;font-weight:500;padding:3px 8px;border-radius:999px;background:var(--bg);border:1px solid var(--line)}
+.mini .ages{border-color:color-mix(in srgb,var(--tc) 55%,var(--line))}
+details.alt-ideas summary{cursor:pointer;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;width:max-content;max-width:100%}
+details.alt-ideas ul{margin-top:6px}
+#act-dialog{width:min(780px,calc(100vw - 32px));max-height:calc(100vh - 48px);padding:0;border:0;border-radius:22px;background:var(--surface);color:var(--ink);overflow:auto;box-shadow:0 30px 80px -20px rgba(0,0,0,.45)}
+#act-dialog::backdrop{background:rgba(20,26,45,.55)}
+#act-dialog .res{border:0;box-shadow:none;border-radius:0;border-top:8px solid var(--tc);padding:28px}
+#act-close{position:sticky;top:12px;float:right;margin:12px 12px -52px 0;z-index:2;width:40px;height:40px;border-radius:50%;border:0;background:var(--ink);color:var(--bg);display:grid;place-items:center;cursor:pointer}
+#act-close svg{width:18px;height:18px}
+#act-dialog .card-top{padding-right:48px}
+:root:has(#act-dialog[open]){overflow:hidden}
+@media (max-width:560px){#act-dialog{width:100vw;max-width:100vw;height:100%;max-height:100%;border-radius:0;margin:0}#act-dialog .res{padding:20px max(16px,env(safe-area-inset-right,0px)) 28px max(16px,env(safe-area-inset-left,0px))}.tile-grid{grid-template-columns:1fr 1fr;gap:12px}.tile-title{font-size:1.05rem}.tile-sum{display:none}}
+.unit-empty{padding:18px;border-radius:var(--r);border:2px dashed var(--line);color:var(--muted)}
+.t-hero{background:color-mix(in srgb,var(--tc) 22%,var(--bg));border-bottom:10px solid var(--tc)}
+.t-hero .wrap{display:grid;gap:14px}
+.crumb{font-size:.88rem;color:var(--muted)}
+.crumb a{color:var(--ink);font-weight:500}
+.t-hero h1{font-size:clamp(2.6rem,7vw,4.2rem);font-weight:800}
+.t-hero p{max-width:62ch}
+.unit-head{display:grid;gap:10px;margin-bottom:24px;max-width:720px}
+.unit-head h2{font-size:clamp(1.8rem,4vw,2.4rem)}
+.central{font-family:var(--display);font-size:1.25rem;font-weight:700;padding:14px 18px;border-radius:14px;background:var(--surface);border:2px dashed var(--tc)}
+.central small{display:block;font-family:var(--body);font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:2px}
+.alt-ideas{display:grid;gap:6px;font-size:.92rem;color:var(--muted)}
+.alt-ideas h4{margin:0;font-size:.72rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600}
+.alt-ideas ul{margin:0;padding-left:18px;display:grid;gap:2px}
+.alt-ideas b{color:var(--ink);font-weight:600}
+.filters{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:10px}
+.age-note{font-size:.88rem;color:var(--muted);margin-bottom:22px}
+.filters span{font-size:.85rem;color:var(--muted);font-weight:500;margin-right:4px;min-width:150px}
+.filters button{font:inherit;font-size:.9rem;font-weight:600;padding:8px 16px;border-radius:999px;border:2px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.filters button[aria-pressed="true"]{background:var(--tc);border-color:var(--tc);color:#fff}
+.res-list{display:grid;gap:18px}
+.res{display:grid;gap:14px;padding:26px;border-radius:var(--r);background:var(--surface);border:1px solid var(--line);border-left:8px solid var(--tc);box-shadow:0 10px 30px -20px rgba(30,42,68,.4);min-width:0}
+.res h3{font-size:1.6rem}
+.res .art{position:relative;margin:0;container-type:inline-size;border-radius:14px;overflow:hidden}
+.res .art img{display:block;width:100%;height:auto;max-height:min(50vh,480px);object-fit:contain;background:#FFFFFF}
+.bubble{position:absolute;top:3%;left:50%;font-family:var(--display);font-weight:800;font-size:max(9px,2.5cqw);line-height:1;padding:.55em 1em;border-radius:999px;background:#1E2A44;color:#fff;box-shadow:0 6px 14px -8px rgba(0,0,0,.5)}
+.bubble::after{content:"";position:absolute;left:1.4em;bottom:-.55em;border:.35em solid transparent;border-top:.6em solid #1E2A44;border-bottom:0}
+.res .qs{display:grid;gap:6px;margin:0;padding:0;list-style:none}
+.res .qs li{font-family:var(--display);font-weight:700;font-size:1.08rem;padding-left:14px;border-left:4px solid var(--tc)}
+.res details{border-top:1px solid var(--line);padding-top:12px}
+.res summary{cursor:pointer;font-weight:600;color:var(--tc);width:max-content;max-width:100%}
+.res .body{display:grid;gap:16px;margin-top:14px}
+.res h4{margin:0 0 4px;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.res ol,.res ul.plain{margin:0;padding-left:20px;display:grid;gap:4px}
+.adapt{display:grid;gap:8px;list-style:none;margin:0;padding:0}
+.adapt li{padding:10px 14px;border-radius:12px;background:var(--bg);border:1px solid var(--line)}
+.adapt li b{display:block;font-size:.85rem}
+.adapt li.hl{border:2px solid var(--tc);background:color-mix(in srgb,var(--tc) 12%,var(--surface))}
+.big{padding:14px 18px;border-radius:12px;background:var(--bg);border:2px solid var(--ink)}
+.dls{display:grid;gap:8px;padding:14px 16px;border-radius:12px;background:color-mix(in srgb,var(--tc) 8%,var(--surface));border:1px solid color-mix(in srgb,var(--tc) 35%,var(--line))}
+.dls h4{margin:0;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.dl-row{display:flex;flex-wrap:wrap;gap:10px}
+.dl{display:flex;gap:10px;align-items:center;padding:10px 14px;border-radius:12px;background:var(--surface);border:2px solid var(--tc);color:var(--ink);text-decoration:none;min-width:0;flex:1 1 220px}
+.dl:hover{background:color-mix(in srgb,var(--tc) 12%,var(--surface))}
+.dl svg{width:22px;height:22px;flex:none;color:var(--tc)}
+.dl b{display:block;font-weight:600}
+.dl small{display:block;color:var(--muted);font-size:.78rem}
+.lic{font-size:.8rem;color:var(--muted)}
+.dl-msg{font-size:.85rem;color:var(--ink);min-height:0}
+.dl-msg:empty{display:none}
+.play{padding:14px 18px;border-radius:12px;border:2px dashed var(--t-express);background:color-mix(in srgb,var(--t-express) 12%,var(--surface))}
+.play-fig{margin:12px 0 0;display:grid;gap:6px;justify-items:start}
+.play-fig img{width:100%;max-width:360px;height:auto;border-radius:10px;display:block}
+.play-fig figcaption{font-size:.85rem;color:var(--muted)}
+.reflect{padding:14px 18px;border-radius:12px;background:color-mix(in srgb,var(--t-world) 14%,var(--surface))}
+.facts{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:.85rem;color:var(--muted)}
+.facts b{color:var(--ink);font-weight:600}
+.empty{padding:22px;border-radius:var(--r);border:2px dashed var(--line);color:var(--muted)}
+.soon{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:40px}
+.soon div{padding:20px;border-radius:var(--r);border:2px dashed color-mix(in srgb,var(--tc) 50%,var(--line))}
+.soon h3{font-size:1.3rem}
+.soon p{color:var(--muted);font-size:.92rem}
+@media (max-width:560px){.soon{grid-template-columns:1fr}.res{padding:20px}}
+.eal-hero{background:color-mix(in srgb,var(--t-lang) 18%,var(--bg));border-bottom:10px solid var(--t-lang)}
+.tips{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:18px;counter-reset:tip}
+.tips li{counter-increment:tip;display:grid;gap:8px;align-content:start;padding:22px;border-radius:var(--r);background:var(--surface);border:1px solid var(--line);min-width:0}
+.tips li::before{content:counter(tip);display:grid;place-items:center;width:34px;height:34px;border-radius:50%;background:var(--t-lang);color:#fff;font-family:var(--display);font-weight:800}
+.tips h3{font-size:1.25rem}
+.tips p{color:var(--muted);font-size:.95rem}
+.grow{margin-top:28px;color:var(--muted)}
+.grow a,.features a{color:var(--ink);font-weight:600}
+@media (max-width:860px){.tips{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.tips{grid-template-columns:1fr}}
+/* hero */
+.hero{background:linear-gradient(180deg,var(--sun),var(--bg))}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:clamp(28px,5vw,64px);align-items:center}
+.hero-text{display:grid;gap:20px;min-width:0}
+.hero h1{font-size:clamp(3rem,8vw,5.4rem);font-weight:800;letter-spacing:-.01em}
+.hero h1 span{display:block;font-size:.34em;font-weight:600;color:var(--muted);letter-spacing:0;margin-top:6px}
+.tagline{font-family:var(--display);font-size:clamp(1.25rem,2.6vw,1.6rem);font-weight:700;color:var(--accent)}
+.hero p.lead{max-width:58ch;color:var(--ink)}
+.hero p.lead + p.lead{color:var(--muted)}
+.btns{display:flex;gap:12px;flex-wrap:wrap;margin-top:6px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:2px solid var(--ink);transition:transform .15s}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:hover{transform:translateY(-2px)}
+.stacker{min-width:0}
+.stacker svg{width:100%;height:auto;display:block}
+.stacker path{fill:none;stroke-width:24;stroke-linecap:round;transition:transform .25s}
+.stacker .arc{cursor:pointer;outline:none}
+.stacker .base path{stroke-width:16}
+.stacker .base:hover path,.stacker .base.on path,.stacker .base:focus-visible path{transform:translateY(2px)}
+.stacker .base:focus-visible path{stroke-width:20}
+.stacker .arc:hover path,.stacker .arc.on path,.stacker .arc:focus-visible path{transform:translateY(-6px)}
+.stacker .arc:focus-visible path{stroke-width:30}
+#arc-name{display:block;font-family:var(--display);font-weight:800;font-size:1.25rem;color:var(--ink);min-height:1.6em}
+.stacker figcaption{text-align:center;font-size:.85rem;color:var(--muted);margin-top:10px;display:grid;gap:2px}
+
+/* themes */
+.themes{background:var(--sky)}
+.theme-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.theme{--c:var(--t-who);position:relative;display:grid;gap:12px;align-content:start;padding:24px;padding-top:30px;border-radius:var(--r);background:color-mix(in srgb,var(--c) 24%,var(--surface));border-top:10px solid var(--c);box-shadow:0 12px 24px -18px color-mix(in srgb,var(--c) 80%,transparent);min-width:0}
+.theme .dot{width:40px;height:20px}
+.theme .dot path{fill:none;stroke:var(--c);stroke-width:7;stroke-linecap:round}
+.theme h3{font-size:1.4rem;font-weight:700}
+.theme p{color:var(--ink);font-size:.95rem}
+.units{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.units span{font-size:.8rem;font-weight:500;padding:4px 10px;border-radius:999px;background:var(--surface);border:1.5px solid var(--c)}
+.req{position:absolute;top:22px;right:18px;font-size:.68rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--ink);background:var(--surface);padding:3px 9px;border-radius:999px;border:1.5px solid var(--c)}
+
+/* ages */
+.age-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.age{--c:var(--t-where);display:grid;gap:8px;padding:24px;border-radius:var(--r);border:2.5px solid var(--c);background:color-mix(in srgb,var(--c) 14%,var(--surface));min-width:0;transition:transform .15s}
+.age:hover{transform:translateY(-3px)}
+.age .years{color:var(--c)}
+.age .years{font-family:var(--display);font-weight:800;font-size:2.3rem;line-height:1;font-variant-numeric:tabular-nums}
+.age h3{font-size:1.2rem}
+.age p{color:var(--ink);font-size:.95rem}
+.age .bar{display:flex;gap:4px;margin-bottom:4px}
+.age .bar i{height:8px;border-radius:4px;background:var(--line);flex:1}
+.age .bar i.on{background:var(--c)}
+
+/* features + sample */
+.find{display:block}
+.find .features{grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px 32px}
+.features{display:grid;gap:18px;list-style:none;margin:0;padding:0}
+.features li{display:grid;grid-template-columns:36px 1fr;gap:14px;align-items:start}
+.features svg{width:36px;height:36px}
+.features b{display:block;font-weight:600}
+.features span{color:var(--muted);font-size:.95rem}
+.sample-label{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--muted);margin-bottom:10px}
+.card{display:grid;gap:14px;padding:26px;border-radius:var(--r);background:var(--surface);border:1px solid var(--line);box-shadow:0 10px 30px -18px rgba(30,42,68,.35);min-width:0}
+.card-top{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;align-items:center}
+.theme-pill{font-size:.8rem;font-weight:600;padding:4px 12px;border-radius:999px;color:var(--t-world);background:color-mix(in srgb,var(--t-world) calc(var(--tint)*100%),var(--surface))}
+.badge{display:inline-flex;align-items:center;gap:6px;font-size:.78rem;font-weight:600;padding:4px 10px;border-radius:999px;background:var(--ink);color:var(--bg)}
+.badge svg{width:14px;height:14px}
+.card h3{font-size:1.55rem}
+.card p{color:var(--muted);font-size:.95rem}
+.q{font-family:var(--display);font-size:1.15rem;font-weight:700;color:var(--ink);padding-left:14px;border-left:4px solid var(--t-world)}
+.tags{display:flex;flex-wrap:wrap;gap:6px}
+.tags span,.tags button{font:inherit;font-size:.78rem;padding:4px 10px;border-radius:8px;background:var(--bg);color:var(--ink);border:1px solid var(--line)}
+.tags button{cursor:pointer}
+.tags button:hover{border-color:var(--ink)}
+.tags .eal{border:2px solid var(--ink);font-weight:600}
+.filters + .filters{margin-top:4px}
+.card .meta{font-size:.82rem;color:var(--muted)}
+
+/* note */
+.note .wrap{display:grid;grid-template-columns:auto 1fr;gap:clamp(20px,4vw,40px);align-items:center}
+.avatar{width:120px;height:120px;border-radius:50%;background:conic-gradient(var(--t-who) 0 60deg,var(--t-where) 0 120deg,var(--t-express) 0 180deg,var(--t-world) 0 240deg,var(--t-organize) 0 300deg,var(--t-planet) 0);display:grid;place-items:center}
+.avatar span{width:104px;height:104px;border-radius:50%;background:var(--bg);display:grid;place-items:center;font-family:var(--display);font-weight:800;font-size:2.2rem}
+.note-text{display:grid;gap:14px;min-width:0;max-width:65ch}
+.note-text h2{font-size:clamp(1.7rem,3.5vw,2.2rem)}
+.note-text p{color:var(--muted)}
+
+footer{border-top:1px solid var(--line);padding-block:28px;background:var(--surface)}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap;font-size:.85rem;color:var(--muted)}
+
+@media (max-width:860px){
+  .hero .wrap,.find{grid-template-columns:1fr}
+  .stacker{max-width:440px}
+  .theme-grid,.age-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:560px){
+  .theme-grid,.age-grid{grid-template-columns:1fr}
+  .note .wrap{grid-template-columns:1fr}
+  nav a{padding:6px 10px;font-size:.85rem}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="mini-arc" viewBox="0 0 40 20"><path d="M5 18 A15 15 0 0 1 35 18"/></symbol>
+  </defs>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#home" aria-label="The Inquiry Den home">
+      <svg viewBox="0 0 44 30" aria-hidden="true"><path d="M2.0 24 A20.0 20.0 0 0 1 42.0 24" fill="none" stroke="var(--t-who)" stroke-width="2.6" stroke-linecap="round"/><path d="M5.2 24 A16.8 16.8 0 0 1 38.8 24" fill="none" stroke="var(--t-where)" stroke-width="2.6" stroke-linecap="round"/><path d="M8.4 24 A13.6 13.6 0 0 1 35.6 24" fill="none" stroke="var(--t-express)" stroke-width="2.6" stroke-linecap="round"/><path d="M11.6 24 A10.4 10.4 0 0 1 32.4 24" fill="none" stroke="var(--t-world)" stroke-width="2.6" stroke-linecap="round"/><path d="M14.8 24 A7.2 7.2 0 0 1 29.2 24" fill="none" stroke="var(--t-organize)" stroke-width="2.6" stroke-linecap="round"/><path d="M18.0 24 A4.0 4.0 0 0 1 26.0 24" fill="none" stroke="var(--t-planet)" stroke-width="2.6" stroke-linecap="round"/><path d="M2.5 28 H41.5" stroke="var(--t-lang)" stroke-width="2.6" stroke-linecap="round"/></svg>
+      <span><b>The Inquiry Den</b><small>by Miss Caroline</small></span>
+    </a>
+    <div class="head-right"><nav aria-label="Main">
+      <ul>
+        <li><a href="#themes">Six themes</a></li>
+        <li><a href="#ages">Browse by age</a></li>
+        <li><a href="#language-den">Language Den</a></li>
+        <li><a href="#raccoons">Two raccoons</a></li>
+        <li><a href="#about">About me</a></li>
+      </ul>
+    </nav>
+    <a class="nav-search" href="#search" aria-label="Search activities"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2.2"/><path d="M13 13l4.5 4.5" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></a>
+    <button id="mode" type="button" aria-label="Switch between light and dark">
+      <svg class="sunicon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="4" fill="var(--t-express)"/><g stroke="var(--t-where)" stroke-width="2" stroke-linecap="round"><path d="M10 1.5v2M10 16.5v2M1.5 10h2M16.5 10h2M4 4l1.4 1.4M14.6 14.6L16 16M4 16l1.4-1.4M14.6 5.4L16 4"/></g></svg>
+      <svg class="moon" viewBox="0 0 20 20" aria-hidden="true"><path d="M15.5 12.5A6.5 6.5 0 0 1 7.5 4.5a6.5 6.5 0 1 0 8 8z" fill="var(--t-express)"/></svg>
+    </button></div>
+  </div>
+</header>
+
+<main id="top">
+<div id="home-view">
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-text">
+        <h1>The Inquiry Den <span>by Miss Caroline</span></h1>
+        <p class="tagline">Play-based, PYP-inspired ideas for ages 2–5</p>
+        <p class="lead">Welcome to The Inquiry Den, a growing collection of activities, games, and unit ideas for young learners, built around the six transdisciplinary themes of the IB Primary Years Programme.</p>
+        <p class="lead">Young children learn best when they're curious, moving, and exploring. Every idea here is designed to spark questions, invite hands-on discovery, and help little learners make sense of their world, whether they're two-year-olds just finding their words or five-year-olds ready to share big ideas.</p>
+        <div class="btns">
+          <a class="btn primary" href="#themes">Explore the themes</a>
+          <a class="btn" href="#about">About me</a>
+        </div>
+        <form class="search-form home-search" id="home-search" role="search">
+          <label for="hq" class="sr-only">Search activities</label>
+          <input id="hq" type="search" placeholder="Search activities: “family”, “shapes”, “puppet”…" autocomplete="off">
+          <button type="submit" class="btn">Search</button>
+        </form>
+      </div>
+      <figure class="stacker" style="margin:0">
+        <svg viewBox="0 0 400 232" role="img" aria-label="A rainbow stacker with six arcs, one for each transdisciplinary theme, standing on a teal base for the Language Den">
+          <g class="arc" tabindex="0" role="button" data-c="var(--t-who)" data-link="who-we-are"><title>Who we are</title><path d="M25 200 A175 175 0 0 1 375 200" stroke="var(--t-who)"/></g>
+          <g class="arc" tabindex="0" role="button" data-c="var(--t-where)"><title>Where we are in place and time</title><path d="M52 200 A148 148 0 0 1 348 200" stroke="var(--t-where)"/></g>
+          <g class="arc" tabindex="0" role="button" data-c="var(--t-express)"><title>How we express ourselves</title><path d="M79 200 A121 121 0 0 1 321 200" stroke="var(--t-express)"/></g>
+          <g class="arc" tabindex="0" role="button" data-c="var(--t-world)" data-link="how-the-world-works"><title>How the world works</title><path d="M106 200 A94 94 0 0 1 294 200" stroke="var(--t-world)"/></g>
+          <g class="arc" tabindex="0" role="button" data-c="var(--t-organize)" data-link="how-we-organize-ourselves"><title>How we organize ourselves</title><path d="M133 200 A67 67 0 0 1 267 200" stroke="var(--t-organize)"/></g>
+          <g class="arc" tabindex="0" role="button" data-c="var(--t-planet)"><title>Sharing the planet</title><path d="M160 200 A40 40 0 0 1 240 200" stroke="var(--t-planet)"/></g>
+          <g class="arc base" tabindex="0" role="button" data-c="var(--t-lang)" data-link="language-den"><title>The Language Den</title><path d="M20 223 H380" stroke="var(--t-lang)"/></g>
+        </svg>
+        <figcaption><span id="arc-name" aria-live="polite">Six themes, one den</span><span id="arc-hint">Tap an arc to see its theme.</span></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="themes" id="themes">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Explore by theme</span>
+        <h2>The six transdisciplinary themes</h2>
+        <p>Each theme holds unit ideas, and each unit holds activities for every age band. In the early years, schools teach at least four themes a year, and two of them are always included.</p>
+      </div>
+      <div class="theme-grid">
+        <article class="theme" style="--c:var(--t-who)">
+          <span class="req">Every year</span>
+          <svg class="dot" aria-hidden="true"><use href="#mini-arc"/></svg>
+          <h3>Who we are</h3>
+          <p>Ourselves, our bodies, feelings, families and friends.</p>
+          <div class="units"><span>My face</span><span>My family</span><span>Being a good friend</span><span>My feelings</span></div>
+          <a class="see" href="#who-we-are">See activities →</a>
+        </article>
+        <article class="theme" style="--c:var(--t-where)">
+          <svg class="dot" aria-hidden="true"><use href="#mini-arc"/></svg>
+          <h3>Where we are in place and time</h3>
+          <p>Our homes, journeys, where we come from, and how things were before.</p>
+          <div class="units"><span>My home</span><span>Journeys</span><span>Then and now</span></div>
+        </article>
+        <article class="theme" style="--c:var(--t-express)">
+          <span class="req">Every year</span>
+          <svg class="dot" aria-hidden="true"><use href="#mini-arc"/></svg>
+          <h3>How we express ourselves</h3>
+          <p>Sharing ideas and feelings through art, music, stories and play.</p>
+          <div class="units"><span>Colours all around</span><span>Music and movement</span><span>Stories we tell</span></div>
+        </article>
+        <article class="theme" style="--c:var(--t-world)">
+          <svg class="dot" aria-hidden="true"><use href="#mini-arc"/></svg>
+          <h3>How the world works</h3>
+          <p>Nature, materials, weather, and noticing how things change.</p>
+          <div class="units"><span>Sorting things</span><span>Minibeasts</span><span>Water play</span></div>
+          <a class="see" href="#how-the-world-works">See activities →</a>
+        </article>
+        <article class="theme" style="--c:var(--t-organize)">
+          <svg class="dot" aria-hidden="true"><use href="#mini-arc"/></svg>
+          <h3>How we organize ourselves</h3>
+          <p>Communities, helpers, routines, and how groups work together.</p>
+          <div class="units"><span>Our classroom</span><span>People who help us</span><span>Shops and markets</span></div>
+          <a class="see" href="#how-we-organize-ourselves">See activities →</a>
+        </article>
+        <article class="theme" style="--c:var(--t-planet)">
+          <svg class="dot" aria-hidden="true"><use href="#mini-arc"/></svg>
+          <h3>Sharing the planet</h3>
+          <p>Animals, plants, and caring for the world we all share.</p>
+          <div class="units"><span>Animal homes</span><span>Growing things</span><span>Reduce and reuse</span></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="lang-teaser">
+    <div class="wrap">
+      <div class="lt-text">
+        <span class="eyebrow">Where it all begins</span>
+        <h2>The Language Den</h2>
+        <p>Language is what all learning is built on. Many young children are still learning English, so this hub gathers my EAL activities: vocabulary games, listening and speaking activities, and ways to run a busy class when children don’t yet understand every word.</p>
+        <div class="btns"><a class="btn lt-btn" href="#language-den">Visit the Language Den</a><a class="btn" href="#english-learners">Read my tips</a></div>
+      </div>
+      <svg class="lt-art" viewBox="0 0 200 140" aria-hidden="true"><path d="M20 130a80 80 0 0 1 160 0" fill="none" stroke="var(--t-lang)" stroke-width="16" stroke-linecap="round"/><rect x="58" y="44" width="84" height="52" rx="18" fill="var(--surface)" stroke="var(--t-lang)" stroke-width="5"/><path d="M84 96l-10 16 24-16" fill="var(--surface)" stroke="var(--t-lang)" stroke-width="5" stroke-linejoin="round"/><text x="100" y="78" text-anchor="middle" font-family="Baloo 2, Trebuchet MS, sans-serif" font-weight="800" font-size="24" fill="var(--t-lang)">Hello!</text></svg>
+    </div>
+  </section>
+
+  <section id="ages">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Browse by age</span>
+        <h2>Three age bands, one set of resources</h2>
+        <p>Every activity is tagged with the ages it suits, so an idea that works for both toddlers and four-year-olds appears in both places, with tips for adapting it. Ages are a guide: children in one class can be up to a year apart, so choose the level that fits your group.</p>
+      </div>
+      <div class="age-grid">
+        <a class="age" href="#toddlers" style="text-decoration:none;--c:var(--t-where)">
+          <div class="bar" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
+          <span class="years">2–3</span>
+          <h3>Toddlers</h3>
+          <p>Sensory play, songs, movement, and first words. Short, simple, and repeated often.</p>
+        </a>
+        <a class="age" href="#early-years-1" style="text-decoration:none;--c:var(--t-world)">
+          <div class="bar" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></div>
+          <span class="years">3–4</span>
+          <h3>Early Years 1</h3>
+          <p>Hands-on exploring, circle-time games, and growing confidence to ask "why?"</p>
+        </a>
+        <a class="age" href="#early-years-2" style="text-decoration:none;--c:var(--t-organize)">
+          <div class="bar" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></div>
+          <span class="years">4–5</span>
+          <h3>Early Years 2</h3>
+          <p>Longer investigations, sharing ideas with others, and reflecting on what they found.</p>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="themes" id="find">
+    <div class="wrap find">
+      <div>
+        <div class="section-head">
+          <span class="eyebrow">What you'll find here</span>
+          <h2>Ideas you can use on Monday morning</h2>
+        </div>
+        <ul class="features">
+          <li><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M6 30 A12 12 0 0 1 30 30" fill="none" stroke="var(--t-who)" stroke-width="5" stroke-linecap="round"/></svg><div><b>Ideas for every theme</b><span>Activities organised by the six themes and grouped into unit ideas.</span></div></li>
+          <li><svg viewBox="0 0 36 36" aria-hidden="true"><rect x="5" y="20" width="6" height="10" rx="3" fill="var(--t-where)"/><rect x="15" y="14" width="6" height="16" rx="3" fill="var(--t-where)"/><rect x="25" y="7" width="6" height="23" rx="3" fill="var(--t-where)"/></svg><div><b>Sorted by age</b><span>Filter by Toddlers (2–3), Early Years 1 (3–4) and Early Years 2 (4–5), with tips for adapting each activity up or down.</span></div></li>
+          <li><svg viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="12" fill="none" stroke="var(--t-express)" stroke-width="5"/><circle cx="18" cy="18" r="3.5" fill="var(--t-express)"/></svg><div><b>Games with a purpose</b><span>Circle time, movement and play activities framed around inquiry questions.</span></div></li>
+          <li><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M6 9h18a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H14l-6 5v-5H6a0 0 0 0 1 0 0V9z" fill="none" stroke="var(--t-organize)" stroke-width="4" stroke-linejoin="round"/></svg><div><b>EAL-friendly ideas</b><span>Activities that work well for children learning in English as an additional language. <a href="#english-learners">Read my tips for inquiry with young English learners</a>.</span></div></li>
+          <li><svg viewBox="0 0 36 36" aria-hidden="true"><path d="M8 19l7 7 13-15" fill="none" stroke="var(--t-world)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><div><b>Classroom tested</b><span>Look for the badge on activities I've used with my own classes, with honest reflections on how they went.</span></div></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="note" id="note">
+    <div class="wrap">
+      <div class="avatar" aria-hidden="true"><span>MC</span></div>
+      <div class="note-text">
+        <span class="eyebrow">A note from Miss Caroline</span>
+        <h2>Big ideas, small playful moments</h2>
+        <p>I'm an Early Years teacher with PYP training, experience in bilingual classrooms, and a love for turning big ideas into small, playful moments. I created The Inquiry Den as a place to gather, test, and share ideas, and I'd love for it to become a space where teachers learn from each other.</p>
+        <p>Tried something from the site? Leave a comment and share what worked, or what you'd change.</p>
+        <div class="btns"><a class="btn primary" href="#themes">Explore the themes</a><a class="btn" href="#about">More about me</a></div>
+      </div>
+    </div>
+  </section>
+</div>
+<div id="theme-view" hidden>
+  <section class="t-hero">
+    <div class="wrap">
+      <p class="crumb"><a id="t-crumb-home" href="#themes">Six themes</a> / <span id="t-crumb"></span></p>
+      <h1 id="t-title"></h1>
+      <p id="t-desc"></p>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <div class="filters" id="age-filters" role="group" aria-label="Filter by age">
+        <span>Show activities for:</span>
+        <button type="button" data-age="all" aria-pressed="true">All ages</button>
+        <button type="button" data-age="t" aria-pressed="false">Toddlers · 2–3</button>
+        <button type="button" data-age="e1" aria-pressed="false">Early Years 1 · 3–4</button>
+        <button type="button" data-age="e2" aria-pressed="false">Early Years 2 · 4–5</button>
+      </div>
+      <div class="filters" id="type-filters" role="group" aria-label="Filter by activity type"></div>
+      <p class="age-note" id="age-note">Ages are a guide. Children in one class can be up to a year apart, so choose the level that fits your group.</p>
+      <div id="units"></div>
+      <div class="soon" id="soon"></div>
+    </div>
+  </section>
+</div>
+<div id="eal-view" hidden>
+  <section class="t-hero eal-hero">
+    <div class="wrap">
+      <p class="crumb"><a href="#language-den">The Language Den</a> / Tips</p>
+      <h1>Inquiry with young English learners</h1>
+      <p>Many children in international schools are learning English while they learn everything else. Inquiry still works with them: it just needs more showing, more pictures and more patience with the words. These are the tips I've found most useful in my own classes.</p>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <ol class="tips"><li><h3>Show it, don't just say it</h3><p>Model every game before children play it, with your teaching assistant or a teddy. Children understand the rules by watching, not by listening.</p></li><li><h3>Use pictures for rules</h3><p>A picture card for "stay in your place" or "crayons on paper" works better than repeating the rule in words.</p></li><li><h3>Keep key words few and visual</h3><p>Choose three to five words per activity, show each with a picture, and use them again and again during the game.</p></li><li><h3>Accept every kind of answer</h3><p>Pointing, gestures, one word or an answer in the home language all show thinking. Repeat it back as a full English sentence.</p></li><li><h3>Offer a sentence frame</h3><p>"It's ___ because ___" helps children explain their thinking when they don't yet have the words.</p></li><li><h3>Learn through movement</h3><p>Touching, running to a picture, acting out an animal: when the body joins in, children stay engaged and remember more.</p></li><li><h3>Start stations small</h3><p>Begin with an adult-supported station for about four children, and hand over a little more independence each week.</p></li><li><h3>Make materials familiar</h3><p>Introduce one material at a time and keep it in the same place every day. Once the novelty wears off, children use it calmly.</p></li><li><h3>Value home languages</h3><p>Ask families for words, songs or animal sounds from home. Children's home languages help them think, and show them that everything they bring matters.</p></li><li><h3>Be a silly teacher</h3><p>Make deliberate mistakes: hold up a pencil and ask, "Is it a book?" Children love correcting you, and they say the word without being asked.</p></li><li><h3>Give everyone a piece</h3><p>In whole-class puzzles or games, every child holds a piece or card. "Who has the eye? Come, come!" Nobody waits with nothing to do.</p></li><li><h3>One material, one action, one result</h3><p>Activities children manage on their own need one material, one action and an obvious finished result: number 3, three pencils, done. Open-ended exploring needs an adult nearby.</p></li><li><h3>Act out the wrong way first</h3><p>Grab a card dramatically ("My turn!"), let the children shout "Nooo!", then show the kind way: "Sorry! I wait. Your turn."</p></li></ol>
+      <p class="grow">This list grows as I try new things. <a href="#who-we-are">See activities tagged EAL-friendly</a>.</p>
+    </div>
+  </section>
+</div>
+<div id="about-view" hidden>
+  <section class="about-hero">
+    <div class="wrap">
+      <div class="ah-photo" aria-hidden="true"><span class="ph-ring"><span>Photo</span></span></div>
+      <div class="ah-text">
+        <p class="crumb"><a href="#home">Home</a> / About me</p>
+        <h1>Hi, I’m Miss Caroline</h1>
+        <p class="ah-name">Kerlijne Stessens · Early Years teacher · Ho Chi Minh City</p>
+        <p class="ah-lead">I’m an Early Years teacher with PYP training, experience in bilingual classrooms, and a love for turning big ideas into small, playful moments.</p>
+        <div class="btns">
+          <a class="btn primary" href="#about" id="to-contact">Get in touch</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap about-col">
+      <div class="about-block">
+        <span class="eyebrow">My story</span>
+        <h2>A second career, chosen on purpose</h2>
+        <p>My name is Kerlijne Stessens, but in the classroom I go by Miss Caroline. I spent a decade working in the corporate world before I followed my heart into teaching, inspired by my own creative Grade 3 teacher. During my PGCE in Primary Education, I fell in love with the early years. Today I teach in the early years at a bilingual school, where many children are learning English, and I bring that experience together with my PYP training here in The Inquiry Den.</p>
+      </div>
+
+      <div class="about-block">
+        <span class="eyebrow">My languages</span>
+        <h2>I know what it’s like to learn in another language</h2>
+        <p>Dutch is my first language. I learned English and Mandarin Chinese later, and during my corporate years in China I worked fully in Chinese. That experience is why I care so much about children learning in English as an additional language: I know how much it takes, and how much it helps when someone shows you instead of just telling you.</p>
+        <ul class="lang-chips">
+          <li><b>Dutch</b><span>native</span></li>
+          <li><b>English</b><span>IELTS 8.5 · C2</span></li>
+          <li><b>Mandarin Chinese</b><span>fluent</span></li>
+        </ul>
+      </div>
+
+      <div class="about-block">
+        <span class="eyebrow">How I teach</span>
+        <h2>Play with a purpose</h2>
+        <ul class="beliefs">
+          <li><b>Relationships first.</b> Children learn best when they feel safe and known, and when families feel welcome too.</li>
+          <li><b>Show, don’t just tell.</b> With young English learners, I model, use pictures and gestures, and let children understand by doing.</li>
+          <li><b>Fun and structure together.</b> Games, movement and songs, held together by clear and predictable routines.</li>
+          <li><b>Every child included.</b> Activities should work for children with different needs, languages and confidence levels.</li>
+          <li><b>Always reflecting.</b> I look honestly at what worked and what didn’t, and I keep improving. That’s why every tested activity here includes “How it went”.</li>
+        </ul>
+      </div>
+
+      <div class="side-card about-contact" id="about-contact">
+        <h3>Get in touch</h3>
+        <p>I’d love to hear from teachers who try these activities, and from schools.</p>
+        <div class="btns">
+          <a class="btn primary" href="#about" aria-disabled="true" title="Add your email address to switch this on">Email me</a>
+          <a class="btn" href="#about" aria-disabled="true" title="Add your LinkedIn link to switch this on">LinkedIn</a>
+        </div>
+      </div>
+    </div>
+  </section>
+</div>
+<div id="raccoon-view" hidden>
+  <section class="rc-hero">
+    <div class="wrap">
+      <p class="crumb"><a href="#home">Home</a> / Two raccoons</p>
+      <span class="eyebrow">Meet Maple and Rocket</span>
+      <h1>Two little raccoons live in The Inquiry Den</h1>
+      <p class="rc-lead">Every den needs someone living in it. These two raccoons explore the world just like young children do: with questions, mistakes and a lot of giggles. Their stories bring the IB learner profile to life for children aged 2 to 5.</p>
+    </div>
+  </section>
+
+  <section>
+    <div class="wrap rc-col">
+      <div class="rc-pair">
+        <article class="rc-card" style="--rc:var(--t-organize)">
+          <div class="rc-art" aria-hidden="true"><span>Drawing<br>coming soon</span></div>
+          <h2>Maple</h2>
+          <p class="rc-tag">The one who notices</p>
+          <p>Maple notices everything: a missing acorn, a tiny footprint, a patch of dug-up soil. She’s full of questions and loves to investigate. Sometimes she overthinks, though, and by the time she has finished planning, Rocket is already halfway across the stream.</p>
+          <ul class="rc-chips"><li>Notices details</li><li>Asks questions</li><li>Loves to investigate</li></ul>
+        </article>
+        <article class="rc-card" style="--rc:var(--t-where)">
+          <div class="rc-art" aria-hidden="true"><span>Drawing<br>coming soon</span></div>
+          <h2>Rocket</h2>
+          <p class="rc-tag">The one who jumps right in</p>
+          <p>Rocket’s ears are folded over, so he often misses the important part of a sentence. “Footprints? Food prints?!” He jumps into action, talks to everyone and always has a brilliant plan, which isn’t always so brilliant. And he’s usually thinking about snacks.</p>
+          <ul class="rc-chips"><li>Jumps into action</li><li>Makes friends easily</li><li>Always hungry</li></ul>
+        </article>
+      </div>
+
+      <div class="about-block">
+        <span class="eyebrow">Better together</span>
+        <h2>Maple asks, Rocket acts</h2>
+        <p>Neither of them is always right. Sometimes Maple asks one question too many, and sometimes Rocket acts before he thinks. Together, they work things out, and usually something funny happens along the way. Children will recognise themselves in both: sometimes we’re Maple, and sometimes we’re Rocket.</p>
+      </div>
+
+      <div class="about-block">
+        <span class="eyebrow">Where they come from</span>
+        <h2>From my childhood toy box</h2>
+        <p>The raccoons started as two soft toys I had as a child. My dad used to make up stories about them, and now they’ve moved into The Inquiry Den to tell new stories to a new group of children.</p>
+      </div>
+
+      <div class="about-block">
+        <span class="eyebrow">Playing with words</span>
+        <h2>Rocket’s folded ears</h2>
+        <p>Rocket often hears the wrong word, and his mix-ups are some of the funniest moments in the stories. They also invite children to listen closely and play with sounds, something every young English learner can enjoy.</p>
+      </div>
+
+      <div class="about-block">
+        <span class="eyebrow">Their stories</span>
+        <h2>A growing collection of stories</h2>
+        <p>Each story follows the raccoons through a small adventure. I’m starting with one story for each attribute of the IB learner profile, like being caring, a risk-taker or a good communicator. More will follow, and some will bring in several attributes at once.</p>
+        <div class="rc-story"><b>The Missing Acorns</b><span>Learner profile: Inquirer · The story is written, and the pictures are on their way.</span></div>
+        <p class="rc-copy">Maple and Rocket, their stories and drawings © 2026 Kerlijne Stessens. All rights reserved.</p>
+      </div>
+    </div>
+  </section>
+</div>
+<div id="search-view" hidden>
+  <section class="t-hero search-hero">
+    <div class="wrap">
+      <p class="crumb"><a href="#home">Home</a> / Search</p>
+      <h1>Find an activity</h1>
+      <form class="search-form" id="search-form" role="search">
+        <label for="q" class="sr-only">Search activities</label>
+        <input id="q" type="search" placeholder="Try “feelings”, “sorting” or “puppet”" autocomplete="off">
+        <button type="submit" class="btn primary">Search</button>
+      </form>
+    </div>
+  </section>
+  <section>
+    <div class="wrap">
+      <div class="topic-row"><span class="eyebrow">Browse by topic</span><div class="topic-chips" id="topic-chips"></div></div>
+      <p class="result-count" id="result-count" role="status"></p>
+      <div class="tile-grid" id="search-results"></div>
+    </div>
+  </section>
+</div>
+  <dialog id="act-dialog" aria-label="Activity">
+    <button type="button" id="act-close" aria-label="Close activity"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M5 5l10 10M15 5L5 15" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg></button>
+    <div id="act-body"></div>
+  </dialog>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 Kerlijne Stessens · The Inquiry Den by Miss Caroline · <a href="#language-den">The Language Den</a></span>
+    <span>The Inquiry Den is an independent resource and is not affiliated with or endorsed by the International Baccalaureate.</span>
+  </div>
+</footer>
+<script>
+(function(){
+  var name=document.getElementById('arc-name'),hint=document.getElementById('arc-hint');
+  var mouse=window.matchMedia('(hover: hover)').matches;
+  if(mouse)hint.textContent='Hover over an arc to see its theme.';
+  var arcs=document.querySelectorAll('.stacker .arc');
+  function show(g){
+    arcs.forEach(function(a){a.classList.toggle('on',a===g);});
+    name.textContent=g.querySelector('title').textContent;
+    name.style.color=g.getAttribute('data-c');
+    var l=g.getAttribute('data-link');
+    hint.textContent=l?(mouse?'Click to see its activities.':'Tap again to see its activities.'):'Activities for this theme are coming soon.';
+  }
+  arcs.forEach(function(g){
+    g.addEventListener('mouseenter',function(){show(g);});
+    g.addEventListener('focus',function(){show(g);});
+    g.addEventListener('click',function(){
+      var l=g.getAttribute('data-link');
+      if(g.classList.contains('on')&&l){location.hash=l;return;}
+      show(g);
+    });
+    g.addEventListener('keydown',function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();var l=g.getAttribute('data-link');if(l)location.hash=l;else show(g);}});
+  });
+})();
+</script>
+<script>
+(function(){
+  var AGES={t:'Toddlers \u00b7 2\u20133',e1:'Early Years 1 \u00b7 3\u20134',e2:'Early Years 2 \u00b7 4\u20135'};
+  var CHECK='<svg viewBox="0 0 14 14" aria-hidden="true"><path d="M2 7.5l3 3 7-8" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>';
+  var RES=[{"title": "Whose eyes are these?", "img": "img/whose-eyes-are-these.jpg", "thumb": "img/whose-eyes-are-these-thumb.jpg", "iw": 1536, "ih": 1024, "alt": "A teacher points at a screen showing a pair of eyes while three children sit on a rug and guess. Beside them, eye cards are matched to face cards.", "ages": ["t", "e1", "e2"], "tested": true, "eal": true, "types": ["Game", "Matching", "Slideshow", "Provocation", "Symbolic play"], "links": ["Language", "Social-emotional", "Visual discrimination"], "lp": ["Inquirer", "Communicator", "Caring"], "concepts": ["Form", "Function"], "overview": "Children guess classmates from close-up photos of their eyes, first on screen, then with matching cards.", "qs": ["What do our eyes help us do?", "How did you know those were your friend’s eyes?"], "materials": "Photos of each child’s eyes and face; a slideshow; laminated eye and face cards. Optional: animal and monster eyes.", "steps": ["Show a pair of eyes: “Whose eyes are these?”", "Children guess and explain how they know. Reveal the full photo.", "Add surprise slides (cat, frog, monster eyes).", "Follow up with the eye and face matching cards."], "home": "At home, children look closely at the eyes of someone in their family. What colour are they? Are they like yours or different? Children share what they found the next day.", "big": "Run the mirror station with an adult, for about four children at a time. Model the rules first with a picture card, and show the key words (eyes, big, brown, glasses) with pictures.", "listen": "Children giving a reason (“It’s Minh because she has glasses”), and the describing words they use.", "play": "Set up a mirror station with hand mirrors, magnifying glasses, paper and crayons. Children look closely at their own eyes and faces and draw self-portraits. Leave the matching cards there too.", "adaptLabel": "Adapting by age", "adapt": [{"a": "t", "h": "Toddlers · 2–3", "t": "One printed sheet of everyone’s eyes at child height; children find themselves and friends."}, {"a": "e1", "h": "Early Years 1 · 3–4", "t": "Slideshow game plus matching cards."}, {"a": "e2", "h": "Early Years 2 · 4–5", "t": "Sort eyes by colour or glasses; children describe their own eyes."}], "ext": ["Add the teachers’ eyes.", "Compare human and animal eyes, a link to How the world works."], "went": "Children recognised friends from their eyes alone with surprising ease. New children warmed up quickly, and it engaged children with additional needs too. Best a month or two into the year.", "theme": "who-we-are", "unit": "face", "iw": 1536, "ih": 548, "topics": ["My face", "Senses", "Friends and sharing"]}, {"title": "Who’s under the blanket?", "img": "img/whos-under-the-blanket.jpg", "thumb": "img/whos-under-the-blanket-thumb.jpg", "iw": 1536, "ih": 1024, "alt": "Children lie on a round rug pretending to sleep around a spotty red blanket with a child hidden underneath, while the teacher and three children look on and guess.", "ages": ["e1", "e2"], "tested": true, "eal": true, "types": ["Game", "Circle time", "Symbolic play"], "links": ["Language", "Social-emotional", "Memory"], "lp": ["Inquirer", "Thinker", "Risk-taker"], "concepts": ["Function"], "overview": "Children pretend to sleep while one friend is hidden under a blanket, then work out who is missing.", "qs": ["What can’t we do when our eyes are closed?", "How did you work out who was hiding?"], "materials": "A large, light blanket or sheet.", "steps": ["Sit in a circle on the floor. Model the rule first: everyone stays in their place and nobody touches the blanket.", "Everyone lies down and pretends to sleep, eyes closed.", "Cover one child with the blanket.", "“Wake up!” Children stay seated, guess and explain how they know."], "big": "Model the game first with your teaching assistant or a teddy under the blanket, so children see the rules instead of only hearing them.", "listen": "How children work it out (“Lan isn’t here!”), noticing who is missing rather than just guessing.", "play": "Leave the blanket and a few soft toys in the role-play corner, so children can play the hiding game themselves with teddies or friends.", "adaptLabel": "Adapting by group size", "adapt": [{"h": "Larger groups (12–15)", "t": "Cover the child in their own place in the circle."}, {"h": "Smaller groups (10–12)", "t": "Tap a child’s shoulder so they move to the front first. Harder to guess; Early Years 1 children learn the signal quickly."}], "ext": ["Sleep checker: one child makes sure everyone’s eyes stay closed.", "Detective questions: children ask yes/no questions before guessing (for confident English speakers)."], "extLabel": "Early Years 2 · 4–5 challenges", "tips": "For Early Years 1, lying down works better than heads on knees. Use a breathable blanket and only hide willing children.", "went": "Children loved the suspense of waking up. The shoulder-tap version worked really well in a class of 11.", "theme": "who-we-are", "unit": "face", "iw": 1536, "ih": 476, "topics": ["My face", "Friends and sharing"]}, {"theme": "who-we-are", "unit": "face", "title": "Draw my teacher’s face", "img": "img/draw-my-teachers-face-cartoon.jpg", "thumb": "img/draw-my-teachers-face-cartoon-thumb.jpg", "iw": 1536, "ih": 1024, "alt": "Illustration: a teacher holds a clear board in front of her face while a child draws an eye on it and other children watch, point and raise their hands.", "ages": ["e1", "e2"], "tested": true, "eal": true, "types": ["Game", "Symbolic play"], "links": ["Language", "Fine motor", "Social-emotional"], "lp": ["Communicator", "Risk-taker"], "concepts": ["Form", "Perspective"], "overview": "The teacher sits behind a clear board, and children take turns drawing the teacher’s face on it, one part at a time.", "qs": ["What is missing from my face?", "Does it look like me? What is different?"], "materials": "A large clear plastic (PVC or acrylic) board, chunky whiteboard markers, a sheet of white paper or card, and a sponge (or cloth) to wipe the board clean.", "steps": ["Sit behind the board so children can see your face through it.", "Invite one child at a time to draw a part: “Who wants to draw my eyes?” The child says the word and draws it on the board, over your face.", "Keep going until the face is complete.", "Hold white paper behind the board to reveal the drawing. Ask: “Does it look like me?”", "Wipe it clean with the sponge and play again."], "listen": "Children comparing the drawing with the real face (“Your eyes are bigger!”), and naming the parts without help.", "play": "Leave the clear board and whiteboard markers out so children can try it themselves: one child holds the board in front of their face while a friend draws. Put hand mirrors, paper and crayons at a table, so children can look at their own face and draw it next to the mirror. Round mirrors (or square ones with rounded corners) are lovely too: children build their face on the mirror with playdough, or draw on it directly with whiteboard markers.", "adaptLabel": "Adapting by age", "adapt": [{"a": "e1", "h": "Early Years 1 · 3–4", "t": "Guide the activity: name the part (“Who wants to draw my eyes?”), or point to it so children say the word themselves. Children draw simple shapes."}, {"a": "e2", "h": "Early Years 2 · 4–5", "t": "Children decide which part to draw and say what they are drawing (“I’m drawing your ears!”, “Two blue eyes”)."}], "went": "With my Early Years 1 class (ages 3–4), I guided the activity and chose the part for each child: “Who wants to draw my eyes?” The children loved seeing the result when I held white paper behind the board. They said I looked more like a monster than a person! Some found it silly and funny, and others were proud of their work. When I asked whether it looked like me, and who looked better, they honestly said that I did.", "topics": ["My face", "Art and drawing"]}, {"theme": "who-we-are", "unit": "family", "title": "Grandma’s walking stick, Grandpa’s glasses", "img": "img/grandmas-walking-stick.jpg", "thumb": "img/grandmas-walking-stick-thumb.jpg", "iw": 1536, "ih": 1024, "alt": "A blindfolded child sticks a paper walking stick onto a big picture of grandma, while a teacher and the other children watch, cheer and make finger glasses.", "ages": ["e1", "e2"], "tested": true, "eal": true, "types": ["Game", "Circle time", "Symbolic play"], "links": ["Language", "Social-emotional", "Gross motor", "Maths"], "lp": ["Caring", "Inquirer"], "concepts": ["Change"], "overview": "Children act out how grandparents move and see, then help a grandpa who has lost his glasses give grandma her walking stick.", "qs": ["Why does grandpa wear glasses? Why does grandma use a walking stick?", "How could we help grandma and grandpa?"], "materials": "A big picture of grandma and paper walking sticks with Blu-tack (free printables below), a picture of a grandpa, a soft blindfold (optional), “I spy” sheets with magnifiers, and for the counting station: grandma cups (free printable below) and coloured wooden counting sticks.", "downloads": [{"label": "Give grandma her walking stick · A3", "file": "downloads/grandma-walking-stick-A3.pdf", "desc": "PDF · 3 pages · a big grandma on A3, plus 8 walking sticks to cut out"}, {"label": "Big grandma poster · A2 from A4", "file": "downloads/grandma-walking-stick-A2-poster.pdf", "desc": "PDF · 6 pages · grandma on 4 A4 sheets that join into an A2 poster, plus 12 larger walking sticks"}, {"label": "“I spy” grandma and grandpa", "file": "downloads/i-spy-grandma-and-grandpa.pdf", "desc": "PDF · 4 pages · A4 · find and count grandma and grandpa with a magnifier, in a simpler and a busier version"}, {"label": "Grandma cups", "file": "downloads/grandma-cups.pdf", "desc": "PDF · 8 pages · curved cup wraps numbered 1 to 6 in four colours that fit snugly around a cut-down paper cup, a hole template and a picture of the finished cups"}], "steps": ["Look at the pictures of grandma and grandpa together. What do you notice? Glasses, a walking stick.", "Act them out: “Grandpa, grandpa, look, look, look!” in a deep voice with finger glasses, then “Grandma, grandma, walk, walk, walk!”, walking slowly with a pretend walking stick.", "Tell the story: Grandpa lost his glasses and can’t see! Can he give grandma her walking stick?", "Play “Give grandma her walking stick”, an adapted version of pin the tail on the donkey: a child closes their eyes or wears a blindfold and sticks the walking stick on grandma. The class calls “Yes, grandpa!” or “No, grandpa!”", "At a station, children use magnifiers to find grandma and grandpa on an “I spy” sheet, and count them. The sheet is a word game to practise “grandma” and “grandpa”, so it shows more than two of each. To talk about real families, ask: “How many grandmas and grandpas do you have?”", "At a counting station, children help the grandmas walk. Each grandma cup shows a number: “This grandma needs three walking sticks!” Children count out that many counting sticks and push them into the holes, one by one. Of course, a real grandma only needs one walking stick: this is a playful game to practise counting and the words “grandma” and “walking stick”. Older children may notice it themselves: “Does grandma really need five walking sticks?”"], "listen": "Children noticing differences (“Grandpa has white hair”) and showing what grandma and grandpa need.", "play": "Add glasses frames (no lenses), a walking stick, cardigans and a rocking chair to the role-play corner. Children pretend to be grandparents and look after each other.", "adaptLabel": "Adapting by age", "adapt": [{"a": "e1", "h": "Early Years 1 · 3–4", "t": "Act it out and play the walking stick game."}, {"a": "e2", "h": "Early Years 2 · 4–5", "t": "The class guides the blindfolded child with “up, down, left, right”. Compare baby, child and grown-up pictures: how do people change?"}], "extLabel": "Making the grandma cups", "extImg": "img/counting-sticks.jpg", "extAlt": "Coloured wooden counting sticks in red, yellow, blue, green, orange and purple.", "extCap": "Coloured wooden counting sticks", "ext": ["You need coloured wooden counting sticks, about 7 cm long, the kind that come in early years maths kits. They are a must: without them, the cups won’t work.", "Cut paper cups down to about 5 cm and turn them upside down.", "Wrap and glue a numbered grandma wrap around each cup. The wraps are curved, so they fit around the cup’s sloping sides.", "Stick a hole template on top of each cup. Carefully mark the holes with a utility knife (box cutter), then poke them through with a counting stick.", "The number, the dots and the holes all match, so children can check their own counting."], "home": "Children bring a photo of their grandparent(s), or another older person they love, and share it with the class. They can also find out one thing that person likes to do.", "tips": "If your classroom has a low touchscreen, show grandma on the screen and, if appropriate, let the children gently stick the paper walking stick straight onto it with a small piece of Blu-tack or tape.", "big": "Acting it out carries the meaning when children don’t yet have the words. Only children who want to wear the blindfold do; others can close their eyes.", "went": "My children didn’t yet have the English to talk about getting older, so acting it out did the work: the deep “Grandpa, grandpa, look, look, look!” with finger glasses, and “Grandma, grandma, walk, walk, walk!” with a pretend walking stick. It helped them picture and remember the words. With children who have more English, this is where a real conversation about growing older can begin. The children loved spying with the magnifiers and talked about everything else they could see on the sheet: great for EAL, and fun for everyone. My Early Years 1 class (ages 3–4) also kept busy with the walking sticks for a long time, sorting them by colour, mixing the colours up again and counting to six.", "topics": ["My family", "Growing and changing"]}, {"theme": "who-we-are", "unit": "friend", "title": "Picnic sharing", "ages": ["t", "e1", "e2"], "tested": true, "eal": true, "types": ["Game", "Circle time", "Symbolic play"], "links": ["Language", "Maths", "Social-emotional"], "lp": ["Caring", "Communicator"], "concepts": ["Responsibility"], "overview": "A picnic basket travels around the circle to music. When the music stops, a child takes a sandwich and shares it with a friend.", "qs": ["Who could you share with?", "How does it feel when someone shares with you?"], "materials": "A picnic basket, laminated paper sandwiches in different colours, and music.", "steps": ["Sit in a circle and pass the basket while the music plays.", "When the music stops, the child holding the basket takes a sandwich and names its colour.", "They give it to a friend who doesn’t have one yet: “Here you are.” “Thank you!”", "Keep going until everyone has a sandwich, then count them together."], "listen": "Children choosing a friend who hasn’t had a turn yet, and using “Here you are” and “Thank you” on their own.", "play": "In an IB toddler class, one child started a picnic with a basket and food, and others soon joined in. The teachers put up umbrellas so the children could sit in the shade, and one child made space so another could sit down. Leave a picnic basket, a blanket and play food in the role-play corner, follow the children’s lead, and add props as their play grows.", "adaptLabel": "Adapting by age", "adapt": [{"a": "t", "h": "Toddlers · 2–3", "t": "Fewer sandwiches, and an adult helps each child give theirs to a friend."}, {"a": "e1", "h": "Early Years 1 · 3–4", "t": "Name the colour and give the sandwich to a friend."}, {"a": "e2", "h": "Early Years 2 · 4–5", "t": "Share fairly: “We have six sandwiches and three friends. How many each?”"}], "ext": ["Children may start sorting the sandwiches by colour on their own. Notice it and ask: “Why did you put these together?”"], "big": "Use two baskets in a large class, so more children get a turn and the circle keeps moving.", "went": "I first played this with family cards, sharing sandwiches with grandma or dad, to practise family words. The children passed the basket well, and something interesting happened: they started sorting the sandwiches by colour on their own. If one child gave grandma a pink sandwich, the next child often did too. They were discovering what sorting means, by themselves. In an IB class, I would make the sharing real, with children sharing with each other.", "topics": ["Friends and sharing", "Food", "Colours", "Numbers and counting"]}, {"theme": "who-we-are", "unit": "friend", "title": "Pass the ball, wear a word", "ages": ["e1", "e2"], "tested": true, "eal": true, "types": ["Game", "Circle time"], "links": ["Language", "Gross motor", "Social-emotional"], "lp": ["Communicator", "Balanced"], "concepts": ["Connection"], "overview": "A few children wear paper crowns showing a word or picture. When the teacher calls a word, the ball rolls to the child wearing it.", "qs": ["Who is wearing the ___?", "How can we help the ball get there?"], "materials": "A soft ball and three or four paper crowns with pictures (unit words, or children’s names and photos).", "steps": ["Sit in a circle. Three or four children wear a crown.", "Call a word: “Roll the ball to the pencil!”", "The ball rolls to the child wearing that word, and everyone says the word together.", "Swap the crowns so other children get a turn."], "listen": "Children helping each other find the right crown (“There! Pencil!”), and calling friends by name.", "play": "Leave the crowns in the dress-up corner so children can play the game with each other.", "adaptLabel": "Adapting by age", "adapt": [{"a": "e1", "h": "Early Years 1 · 3–4", "t": "The teacher rolls the ball to the child wearing the word."}, {"a": "e2", "h": "Early Years 2 · 4–5", "t": "Children call the word themselves and roll the ball to a friend."}], "ext": ["Team blanket: a small group holds a blanket and steers the ball across it to the child wearing the word. It needs teamwork, so save it for small groups, older children or later in the year."], "extLabel": "Early Years 2 · 4–5 challenge", "big": "Split into two circles, one with your teaching assistant, so children don’t wait too long.", "went": "We tried the blanket version in groups of eight at the start of the year, and it didn’t work for my Early Years 1 class (ages 3–4): some children crawled under the blanket and others simply played with it, so I stopped it. Just passing the ball worked much better. The blanket is a lovely team challenge, but it suits smaller groups, older children or later in the year.", "topics": ["Friends and sharing", "Names"]}, {"theme": "how-the-world-works", "unit": "sort", "title": "Feed the monsters", "ages": ["t", "e1", "e2"], "tested": true, "eal": true, "types": ["Game", "Sorting", "Provocation", "Printable"], "links": ["Maths", "Language", "Science"], "lp": ["Thinker", "Inquirer", "Communicator"], "concepts": ["Form", "Function"], "overview": "Two hungry monsters each have a wipe-clean menu. Children decide which monster eats each object from a mixed basket, and find out that the monsters can’t eat just anything.", "qs": ["Which monster eats this one? Why?", "Can a monster eat anything? What fits through its mouth?"], "materials": "Two monsters in different colours, each with a mouth opening and a white menu space you can draw on with a whiteboard marker (the free printables below come for A3 and A4 printers, use as little paper as possible, and have a large mouth cut line that keeps the teeth and is easy to cut). Laminated card monsters work well with small objects; big felt monsters with large mouths can take bigger ones. Stick each monster onto a cardboard box with the mouth hole cut through, so the food drops inside; children can take the objects back out through the top or a side opening. A mixed basket of everyday objects (for example balls, blocks, pencils, leaves and sponges, plus a few things too big to fit).", "steps": ["Introduce the hungry monsters. Draw a simple clue on each menu, such as something pointy and something round. Other pairs work too: round and square, circle and triangle, or hard and soft.", "A child takes an object from the basket. The class names it and looks closely: which menu does it match?", "The child feeds it to the monster they choose. Right monster: “Yum, yum!” Wrong monster: a funny “Not mine!” and the object comes back.", "Bring out something too big for the mouth. Can the monster eat it? Why not?", "Wipe the menus clean, and let the children invent a new menu and a new sorting rule."], "listen": "Children explaining their choice with describing words (“It’s round!”, “Too big!”), and testing whether things fit.", "play": "Leave the monsters, blank menus and the mixed basket at a station. Children draw their own menus, feed the monsters and check each other’s choices.", "adaptLabel": "Adapting by age", "adapt": [{"a": "t", "h": "Toddlers · 2–3", "t": "Start with one monster: does it eat this, or not? “Yum!” or “Not mine!” When children are ready, add a second monster that eats something different: one eats only balls, the other only blocks."}, {"a": "e1", "h": "Early Years 1 · 3–4", "t": "The teacher draws the menus (for example pointy and round, or hard and soft); children sort and say why."}, {"a": "e2", "h": "Early Years 2 · 4–5", "t": "Children choose the sorting rule (colour, size, soft or hard) and draw the menu. Or feed the monster in secret and let the class work out the rule."}], "ext": ["Odd one out: add something that fits neither menu, like a square block when the menus show pointy and round. Which monster eats it? Neither? Do we need a third monster?", "Use the monsters in any unit: wipe the menus and draw letters, numbers or colours.", "Secret menu: feed the monster without showing its menu, and let the children work out what it likes."], "big": "Model with your teaching assistant first. Give each child one item, then call “Who has something round?” so nobody waits with nothing to do.", "went": "I used card monsters with a round mouth and pictures of what each one ate, to sort pencils and crayons. I ran it as an EAL-focused activity, and it worked well: the children found the monsters very appealing. I learned to keep the reaction to a wrong choice light: a gentle “Not mine!” and a playful chase back to their seat kept the excitement without making anyone anxious. To lean further into inquiry, use wipe-clean menus so children make the sorting rules themselves, or add an object that fits neither group, like an eraser among the pencils and crayons. Depending on the class, this can lead to some fantastic thinking.", "tips": "Keep the monster’s reaction playful, not scary.", "downloads": [{"label": "Big monsters · A3 printer", "file": "downloads/feed-the-monsters-A3.pdf", "desc": "PDF · 2 pages · one monster per A3 sheet (about 28 × 36 cm)"}, {"label": "Big monsters · A4 printer", "file": "downloads/feed-the-monsters-A4-2-sheets.pdf", "desc": "PDF · 4 pages · each monster on 2 landscape A4 sheets, with a glue strip and cutting guide (about 28 × 35 cm)"}, {"label": "Monster pair · one sheet", "file": "downloads/feed-the-monsters-pair-A4.pdf", "desc": "PDF · 1 page · both monsters side by side; print on A4 for tables or A3 for a medium size"}], "img": "img/feed-the-monsters.jpg", "thumb": "img/feed-the-monsters-thumb.jpg", "iw": 1536, "ih": 1024, "alt": "A teacher kneels on a rug with a basket of objects. One child feeds a ball into a small green monster on a cardboard box, while another child with a pencil looks at a purple monster. Three children sit and watch.", "iw": 1672, "ih": 810, "topics": ["Shapes and sorting", "My classroom"]}, {"theme": "how-we-organize-ourselves", "unit": "class", "title": "Our class agreement", "ages": ["t", "e1", "e2"], "tested": true, "eal": true, "types": ["Circle time", "Symbolic play", "Learning space"], "links": ["Language", "Social-emotional", "Art"], "lp": ["Principled", "Caring"], "concepts": ["Responsibility"], "overview": "A class puppet keeps breaking the rules, and the children teach it what to do. Then everyone adds a handprint to the class agreement poster.", "qs": ["What should the puppet do instead?", "Why do we need this agreement?"], "materials": "A class puppet, picture cards for each agreement, large paper, and washable paint.", "steps": ["Teach each agreement with a gesture and a short chant: gentle hands, walking feet, super sit, ears and eyes listen, raise your hand, share and be kind.", "The puppet breaks one. It sits on your teaching assistant’s head: “Nooo! That’s not a chair!”", "Children correct the puppet, and it tries again, this time the right way.", "Later, the children lead the chant while you “forget” the words.", "Make the poster: every child adds a handprint, then glue the picture cards on top."], "listen": "Children correcting the puppet with the agreement words (“Walking feet!”).", "play": "Keep the puppet in the role-play corner, so children can play teacher and remind it of the agreements.", "adaptLabel": "Adapting by age", "adapt": [{"a": "t", "h": "Toddlers · 2–3", "t": "Two or three agreements, shown by the puppet."}, {"a": "e1", "h": "Early Years 1 · 3–4", "t": "Six agreements with gestures, and children lead the chant."}, {"a": "e2", "h": "Early Years 2 · 4–5", "t": "Children suggest the agreements themselves and draw them for the poster."}], "big": "Do the chant and the puppet with the whole class. Add the handprints in small groups over a few days.", "tips": "The handprint poster was inspired by an IB toddler class.", "went": "I introduced the word “chair” with a class puppet that sat on my teaching assistant’s head (“Nooo! That’s not a chair!”), and then sat on the chair the wrong way. The children loved correcting her. With large groups, I didn’t have time for the painting, but the poster is a lovely way to show that everyone agrees.", "topics": ["Rules and routines", "My classroom"]}, {"theme": "language-den", "unit": "vocab", "title": "Pack a bag", "ages": ["t", "e1", "e2"], "tested": true, "eal": true, "types": ["Game", "Station"], "links": ["Language", "Maths"], "topics": ["My classroom", "Numbers and counting"], "lang": {"words": ["school bag", "pencil", "crayon", "eraser", "book", "numbers 1–6"], "frames": ["Please put two crayons in the bag.", "Here you are."]}, "overview": "Children pack school bags using picture checklists, finding, naming and counting classroom objects.", "materials": "School bags (one per child, plus a big teacher bag), real classroom objects, and picture checklist cards that show each object and how many.", "steps": ["Take things out of the teacher’s bag one at a time. A child names each one, and the class repeats.", "Model packing the bag again, with a packing song.", "Show a checklist card: “Find one pencil.” A child finds it and packs it. The next child finds two erasers, and so on.", "At the tables, every child packs their own bag with a checklist, while an adult counts with them."], "listen": "Children naming objects and counting out loud as they pack.", "adaptLabel": "Adapting by age", "adapt": [{"a": "t", "h": "Toddlers · 2–3", "t": "One object at a time, with no numbers: “Find the book!”"}, {"a": "e1", "h": "Early Years 1 · 3–4", "t": "Checklists with two or three objects and numbers up to three."}, {"a": "e2", "h": "Early Years 2 · 4–5", "t": "One child reads the checklist aloud, and a friend packs the bag."}], "big": "Do the first part with the whole class, then pack bags at tables in groups, each with an adult.", "inquiry": "What would you pack for a picnic, or for the beach? Children draw their own checklist and explain their choices.", "went": ""}, {"theme": "language-den", "unit": "listen", "title": "Touch the table", "ages": ["e1", "e2"], "tested": true, "eal": true, "types": ["Game"], "links": ["Language", "Listening"], "topics": ["My classroom"], "lang": {"words": ["table", "pencil", "book", "chair", "crayon"], "frames": ["Hands on your head!"]}, "overview": "Children sit around a table with their hands on their heads, and touch the table only when they hear the word “table”.", "materials": "A table children can sit around. No other materials needed.", "steps": ["Children sit around a table with their hands on their heads.", "Say classroom words slowly: “Pencil… book… table!”", "When they hear “table”, everyone touches the table. Then: “Hands on your head!”", "Speed up little by little. Keep it a listening game, not a race."], "listen": "Children who wait for the right word instead of copying their friends.", "adaptLabel": "Adapting by age", "adapt": [{"a": "e1", "h": "Early Years 1 · 3–4", "t": "One target word, said slowly, with the object in view."}, {"a": "e2", "h": "Early Years 2 · 4–5", "t": "Change the target word each round, or let a child call the words."}], "ext": ["Use it with any unit: “When you hear eyes, cover your eyes!”"], "big": "Play at two tables at once, one with your teaching assistant, so everyone gets to touch the table.", "went": ""}, {"theme": "language-den", "unit": "speak", "title": "Pass the puppets", "ages": ["t", "e1", "e2"], "tested": true, "eal": true, "types": ["Circle time", "Game"], "links": ["Language", "Social-emotional"], "topics": ["Friends and sharing"], "lang": {"words": ["puppet", "share"], "frames": ["Here you are.", "Thank you.", "Can I borrow it?"]}, "overview": "Puppets travel round the circle to music, and children pass them on with “Here you are” and “Thank you”.", "materials": "Up to four hand puppets or soft toys, and music.", "steps": ["Act out borrowing with your teaching assistant: “Can I borrow it?” “Here you are.” “Thank you.”", "Sit in a circle. Pass one puppet from child to child, using the phrases and gentle hands.", "Add more puppets, up to four at once, and play the music while they travel round the circle."], "listen": "Children saying “Thank you” without being prompted.", "adaptLabel": "Adapting by age", "adapt": [{"a": "t", "h": "Toddlers · 2–3", "t": "One puppet, and an adult says the words with each child."}, {"a": "e1", "h": "Early Years 1 · 3–4", "t": "Four puppets at once, with music."}, {"a": "e2", "h": "Early Years 2 · 4–5", "t": "Children ask for the puppet: “Can I have it, please?”"}], "big": "Four puppets at once keep waiting time short, so even a large circle stays busy.", "went": ""}, {"theme": "language-den", "unit": "listen", "title": "What’s in the magic box?", "ages": ["t", "e1", "e2"], "tested": true, "eal": true, "types": ["Game", "Circle time"], "links": ["Language", "Science"], "topics": ["Senses", "My face"], "lang": {"words": ["ears", "listen", "bell", "rattle", "keys"], "frames": ["I can hear a bell.", "Listen with your ears!"]}, "overview": "Children shake a closed box, listen carefully, and guess what is hidden inside.", "materials": "A box with a lid, and three or four things that make different sounds (a bell, a rattle, keys).", "steps": ["Show the sound makers, name them, and shake each one.", "Hide one in the box. A child shakes it: “Listen with your ears!”", "Children guess, then open the box to check."], "listen": "Children naming the object from its sound alone.", "adaptLabel": "Adapting by age", "adapt": [{"a": "t", "h": "Toddlers · 2–3", "t": "Two very different sounds, like a bell and a rattle."}, {"a": "e1", "h": "Early Years 1 · 3–4", "t": "Three or four sounds, with the objects on show."}, {"a": "e2", "h": "Early Years 2 · 4–5", "t": "Hide the objects first, so children guess from memory and describe the sound (loud, quiet, jingly)."}], "big": "Pass the box round the circle so every child gets to shake it.", "inquiry": "Which things make the loudest sound? Can we sort them by sound? This links to How the world works and the senses.", "went": ""}, {"theme": "language-den", "unit": "listen", "title": "Roll and say", "ages": ["e1", "e2"], "tested": true, "eal": true, "types": ["Game", "Circle time"], "links": ["Language", "Gross motor"], "topics": ["My classroom", "Rules and routines"], "lang": {"words": ["stand up", "sit down", "open your book", "close your book", "pick up your pencil", "put your bag on the table"], "frames": ["Stand up, please!"]}, "overview": "A child rolls a picture dice and gives the instruction on top, and the whole class does it.", "materials": "A large dice with a picture of a classroom instruction on each side.", "steps": ["Round 1: you roll, say the instruction, and everyone does it.", "Round 2: a child rolls, you help them say it, and everyone does it.", "Round 3: a confident child says it on their own, and everyone does it."], "listen": "Children who can say the instruction on their own by the third round.", "adaptLabel": "Adapting by age", "adapt": [{"a": "e1", "h": "Early Years 1 · 3–4", "t": "Say the instruction together with the child."}, {"a": "e2", "h": "Early Years 2 · 4–5", "t": "Children give the instruction alone, and add “slowly” or “quickly”."}], "big": "Everyone acts on every roll, so nobody waits with nothing to do.", "went": ""}, {"theme": "language-den", "unit": "manage", "title": "Puzzle progression", "ages": ["t", "e1", "e2"], "tested": true, "eal": true, "types": ["Circle time", "Station"], "links": ["Language", "Fine motor", "Social-emotional"], "topics": ["My face", "My family", "Rules and routines"], "lang": {"words": ["piece", "eye", "nose", "mouth"], "frames": ["Who has the eye? Come, come!", "My piece. Your turn. I wait."]}, "overview": "The class builds a big puzzle together first, so every child understands how a puzzle works before trying one at a table.", "materials": "A large puzzle with Velcro on the backs of the pieces and on the board, a picture of the finished puzzle, and small two-piece puzzles for the tables.", "steps": ["Show the finished picture first.", "Give every child one piece of the big puzzle.", "Call the pieces: “Who has the eye? Come, come!” The child sticks it on the board.", "At the tables, small groups do two-piece puzzles with the finished picture in view. Act out “My piece. Your turn. I wait.”"], "listen": "Children recognising their piece when it is called, and waiting for their turn.", "adaptLabel": "Adapting by age", "adapt": [{"a": "t", "h": "Toddlers · 2–3", "t": "Big pieces with Velcro, and the finished picture right next to the board."}, {"a": "e1", "h": "Early Years 1 · 3–4", "t": "Two-piece puzzles at the tables after the whole-class build."}, {"a": "e2", "h": "Early Years 2 · 4–5", "t": "Four- to six-piece puzzles, and children call the pieces themselves."}], "big": "Every child holds a piece of the big puzzle, so everyone is involved at once.", "went": "My first attempt showed that the problem wasn’t that my Early Years 1 children couldn’t do puzzles: the task was too hard without a visual guide. Showing the finished picture and building one together first made the difference."}, {"theme": "who-we-are", "unit": "feelings", "title": "Spin, look, make the face!", "ages": ["t", "e1", "e2"], "tested": true, "eal": true, "types": ["Game", "Circle time"], "links": ["Language", "Social-emotional", "Fine motor"], "lp": ["Communicator", "Caring"], "concepts": ["Form", "Perspective"], "topics": ["My face", "Feelings"], "overview": "Children spin a feelings wheel on the screen, then build that feeling on a big felt potato face: angry eyebrows, a happy mouth, scared eyes.", "qs": ["What does an angry face look like? What changes?", "Does it look angry now? What would make it look sad?"], "materials": "The free feelings spinner below on the classroom screen (happy, sad, angry, scared), and a big felt potato face on a board with loose felt pieces: eyebrows, eyes, mouths and teeth for each feeling. If you have a plastic potato head toy, bring it too.", "steps": ["Spin the wheel. Everyone calls out the feeling and makes that face together.", "A child builds the feeling on the felt face, choosing the eyebrows, eyes and mouth.", "The class checks: “Does he look angry? Which piece needs to change?”", "Clear the face and spin again."], "listen": "Children naming the feeling, and explaining what is wrong (“That’s not an angry mouth!”).", "play": "Leave the felt face and pieces at a station with hand mirrors. Children make a face in the mirror, then build it on the felt.", "adaptLabel": "Adapting by age", "adapt": [{"a": "t", "h": "Toddlers · 2–3", "t": "Two feelings only, happy and sad, with an adult helping to choose the pieces."}, {"a": "e1", "h": "Early Years 1 · 3–4", "t": "Four feelings on the spinner; children build the face and the class checks it."}, {"a": "e2", "h": "Early Years 2 · 4–5", "t": "Children add when they feel that way (“I feel happy when…”) and try new feelings, like surprised or tired."}], "ext": ["Open and close the unit with a potato head toy: act silly, make him sneeze so all his parts fly off, and let the children put him back together. Which face should he have now?", "Link to How we express ourselves: children draw or paint a face for each feeling."], "big": "Put two felt faces side by side on the floor. Two children build the same feeling at once, so more is happening and the whole class stays involved. Keep it a shared challenge, not a race: competition doesn’t suit this age.", "tips": "The face is shaped like a potato, inspired by Mr. Potato Head. Preparation takes time: print the templates, cut the pieces from paper, then trace them onto felt. A small Velcro dot on the back of each piece helps it stick to the board.", "downloads": [{"label": "Felt face templates", "file": "downloads/felt-face-templates.pdf", "desc": "A4 · 12 pages · face, eyes, mouths, eyebrows, extras and four picture cards"}], "tools": [{"label": "Feelings spinner", "url": "https://claude.ai/artifact/JycTBinu8yjfTu6ANSfdSN", "desc": "Opens in a new tab · show it on the classroom screen"}], "went": "It went really well. When the spinner stopped, the whole class shouted out the feeling, then watched closely as a friend built the face, and called out when something was wrong: “No, that’s not an angry mouth!” In my small class I did it one child at a time; with a bigger class, two boards side by side keep everyone involved. I built the whole unit around a potato head: I started and ended it with a silly potato head who sneezed and lost all his parts, and the children loved putting him back together."}];
+  var THEMES={"who-we-are": {"name": "Who we are", "c": "--t-who", "desc": "Ourselves, our bodies, feelings, families and friends. Children explore what makes them who they are, and how they are both similar to and different from the people around them.", "units": [{"id": "face", "parent": "All about me", "name": "My face", "central": "Our faces help us explore the world and show others how we feel.", "alts": [["Senses", "Our senses help us discover the world around us."], ["Identity", "Every face is special, and we are alike and different in many ways."]]}, {"id": "family", "parent": "All about me", "name": "My family", "central": "People change as they grow older, and families care for each other.", "alts": [["Belonging", "Families come in many shapes, and each one is special."]]}, {"id": "friend", "parent": "Me and others", "name": "Being a good friend", "central": "Sharing and taking turns help everyone join in.", "alts": [["Communication", "We use words and actions to play well together."]]}, {"id": "feelings", "parent": "Me and others", "name": "My feelings", "central": "Our faces and bodies show how we feel, and noticing feelings helps us understand each other.", "alts": [["Expression", "We can show our feelings in many different ways."]]}], "soon": []}, "how-the-world-works": {"name": "How the world works", "c": "--t-world", "desc": "Nature, materials, weather, and noticing how things change. Children find out how things work by looking closely, sorting, testing and asking why.", "units": [{"id": "sort", "parent": "Looking closely", "name": "Sorting things", "central": "We can sort things by noticing how they are alike and different.", "alts": [["Materials", "Things are made of different materials, and each one does a different job."]]}], "soon": [["Minibeasts", "Activities for finding and watching small creatures."], ["Water play", "Activities for pouring, floating and sinking."]]}, "how-we-organize-ourselves": {"name": "How we organize ourselves", "c": "--t-organize", "desc": "Communities, helpers, routines, and how groups work together. Children discover how a class works when everyone helps.", "units": [{"id": "class", "parent": "Our community", "name": "Our classroom", "central": "Agreements help us learn and play together.", "alts": [["Responsibility", "We all help make our classroom a safe and happy place."]]}], "soon": [["People who help us", "Activities about helpers in our school and community."]]}, "language-den": {"name": "The Language Den", "c": "--t-lang", "kind": "lang", "desc": "Language is what all learning is built on, in every classroom, including inquiry-led ones. Many young children are still learning English or have different language needs, and we need to plan for them carefully. That’s why The Inquiry Den has its own language hub, where I gather my EAL activities. They work in any early years classroom.", "units": [{"id": "vocab", "name": "Vocabulary and naming", "desc": "Games that help children learn, remember and use new words."}, {"id": "listen", "name": "Listening and following instructions", "desc": "Children show they understand by doing, long before they are ready to speak."}, {"id": "speak", "name": "Speaking and sentence frames", "desc": "Short, repeated phrases that children can say with confidence."}, {"id": "manage", "name": "Classroom management for language learners", "desc": "Ways to run a busy class when children don’t yet understand every instruction."}], "soon": [["Letters and sounds", "Playful first steps with letters and their sounds."], ["Songs, chants and routines", "The songs and chants that hold the day together."]]}};
+  function esc(x){return String(x).replace(/[&<>"]/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c];});}
+  function unitOf(r){return THEMES[r.theme].units.filter(function(u){return u.id===r.unit;})[0];}
+  function comments(r){
+    var id=slug(r);
+    return '<section class="comments" aria-labelledby="c-'+id+'"><div class="c-head"><h3 id="c-'+id+'">Teacher comments</h3><span class="soon-pill">Coming soon</span></div>'+
+      '<p class="c-intro">Tried this activity? Share what worked, or what you would change. Comments are checked before they appear.</p>'+
+      '<form class="c-form" onsubmit="return false"><div class="c-row"><label for="cn-'+id+'">Your name</label><input id="cn-'+id+'" type="text" placeholder="Your name and school (optional)" disabled></div>'+
+      '<div class="c-row"><label for="ct-'+id+'">Your comment</label><textarea id="ct-'+id+'" rows="3" placeholder="What did your children do? What would you change?" disabled></textarea></div>'+
+      '<button type="submit" class="btn primary" disabled>Post comment</button></form>'+
+      '<p class="c-empty">No comments yet. Comments open once the site is connected to its comment service.</p></section>';
+  }
+  function card(r,age,full){
+    function tb(t,cls){return '<button type="button" data-tag="'+esc(t)+'"'+(cls?' class="'+cls+'"':'')+'>'+esc(t)+'</button>';}
+    var tags=r.ages.map(function(a){return '<button type="button" data-age="'+a+'">'+AGES[a]+'</button>';}).join('')+r.types.map(function(t){return tb(t);}).join('')+r.links.map(function(l){return tb(l);}).join('')+(r.eal?tb('EAL-friendly','eal'):'');
+    var adapt=r.adapt.map(function(d){return '<li class="'+(d.a&&d.a===age?'hl':'')+'"><b>'+esc(d.h)+'</b>'+esc(d.t)+'</li>';}).join('');
+    return '<article class="res'+(full?' in-dialog':'')+'">'+
+      '<div class="card-top"><span class="theme-pill" style="color:var(--tc);background:color-mix(in srgb,var(--tc) 16%,var(--surface))">'+esc(THEMES[r.theme].name)+' · '+esc(unitOf(r).name)+'</span>'+(r.tested?'<span class="badge">'+CHECK+'Classroom tested</span>':'')+'</div>'+
+      (r.img?'<figure class="art"><img src="'+r.img+'" alt="'+esc(r.alt)+'" width="'+(r.iw||1536)+'" height="'+(r.ih||500)+'" loading="lazy">'+(r.bubble?'<span class="bubble" aria-hidden="true">'+esc(r.bubble)+'</span>':'')+'</figure>':'')+
+      '<h3>'+esc(r.title)+'</h3><p>'+esc(r.overview)+'</p>'+
+      (r.qs?'<ul class="qs">'+r.qs.map(function(q){return '<li>'+esc(q)+'</li>';}).join('')+'</ul>':'')+
+      (r.lang?'<div class="keylang"><h4>Key language</h4><div class="words">'+r.lang.words.map(function(w){return '<span>'+esc(w)+'</span>';}).join('')+'</div>'+(r.lang.frames&&r.lang.frames.length?'<ul class="frames">'+r.lang.frames.map(function(f){return '<li>“'+esc(f)+'”</li>';}).join('')+'</ul>':'')+'</div>':'')+
+      '<div class="tags">'+tags+'</div>'+
+      (r.lp?'<p class="facts"><span><b>Learner Profile:</b> '+r.lp.join(', ')+'</span><span><b>Key concepts:</b> '+r.concepts.join(', ')+'</span></p>':(r.topics?'<p class="facts"><span><b>Topics:</b> '+r.topics.join(', ')+'</span></p>':''))+
+      '<details'+(full||age!=='all'?' open':'')+'><summary>Full activity</summary><div class="body">'+
+        '<div><h4>Materials</h4><p>'+esc(r.materials)+'</p></div>'+
+        '<div><h4>Steps</h4><ol>'+r.steps.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ol></div>'+
+        ((r.downloads||r.tools)?'<div class="dls"><h4>'+(r.tools?'Free resources':'Free printables')+'</h4><div class="dl-row">'+(r.downloads?r.downloads.map(function(d){return '<a class="dl" href="'+d.file+'" download data-dl="'+d.file+'"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v9m0 0l-4-4m4 4l4-4M4 15h12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>'+esc(d.label)+'</b><small>'+esc(d.desc)+'</small></span></a>';}).join(''):'')+(r.tools?r.tools.map(function(d){return '<a class="dl" href="'+d.url+'" target="_blank" rel="noopener"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M11 4h5v5M16 4l-7 7M14 12v4H4V6h4" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>'+esc(d.label)+'</b><small>'+esc(d.desc)+'</small></span></a>';}).join(''):'')+'</div>'+(r.downloads?'<p class="lic">© Kerlijne Stessens. Free for classroom use. Please don’t sell or republish.</p>':'')+'<p class="dl-msg" role="status"></p></div>':'')+
+        (r.listen?'<div><h4>Listen for</h4><p>'+esc(r.listen)+'</p></div>':'')+
+        (r.play?'<div class="play"><h4>Invitation to play</h4><p>'+esc(r.play)+'</p>'+(r.playImg?'<figure class="play-fig"><img src="'+r.playImg+'" width="'+r.playIw+'" height="'+r.playIh+'" alt="'+esc(r.playAlt||'')+'" loading="lazy">'+(r.playCap?'<figcaption>'+esc(r.playCap)+'</figcaption>':'')+'</figure>':'')+'</div>':'')+
+        '<div><h4>'+esc(r.adaptLabel)+'</h4><ul class="adapt">'+adapt+'</ul></div>'+
+        (r.ext?'<div><h4>'+esc(r.extLabel||'Extensions')+'</h4><ul class="plain">'+r.ext.map(function(x){return '<li>'+esc(x)+'</li>';}).join('')+'</ul>'+(r.extImg?'<figure class="play-fig"><img src="'+r.extImg+'" width="900" height="520" alt="'+esc(r.extAlt||'')+'" loading="lazy">'+(r.extCap?'<figcaption>'+esc(r.extCap)+'</figcaption>':'')+'</figure>':'')+'</div>':'')+
+        (r.home?'<div><h4>Home and family link</h4><p>'+esc(r.home)+'</p></div>':'')+
+        (r.big?'<div class="big"><h4>In larger or EAL groups</h4><p>'+esc(r.big)+'</p></div>':'')+
+        (r.tips?'<div><h4>Tips</h4><p>'+esc(r.tips)+'</p></div>':'')+
+        (r.inquiry?'<div class="inq"><h4>Take it further: inquiry</h4><p>'+esc(r.inquiry)+'</p></div>':'')+
+        (r.went?'<div class="reflect"><h4>How it went</h4><p>'+esc(r.went)+'</p></div>':'')+
+      '</div></details>'+(full?comments(r):'')+'</article>';
+  }
+  function slug(r){return r.title.toLowerCase().replace(/[’']/g,'').replace(/[^a-z0-9]+/g,'-').replace(/^-|-$/g,'');}
+  var ICONS={
+    'Sorting':'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="20" cy="22" r="11"/><rect x="34" y="11" width="21" height="21" rx="4"/><path d="M20 38l11 18H9z"/><path d="M44 38l10 9-10 9-10-9z"/></svg>',
+    'Circle time':'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="10" r="6"/><circle cx="52" cy="22" r="6"/><circle cx="52" cy="44" r="6"/><circle cx="32" cy="55" r="6"/><circle cx="12" cy="44" r="6"/><circle cx="12" cy="22" r="6"/></svg>',
+    'Game':'<svg viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="22"/><path d="M12 26c12 6 28 6 40 0M12 38c12-6 28-6 40 0" fill="none" stroke="var(--surface)" stroke-width="3"/></svg>',
+    'default':'<svg viewBox="0 0 64 64" aria-hidden="true"><path d="M6 50a26 26 0 0 1 52 0" fill="none" stroke-width="7"/><path d="M18 50a14 14 0 0 1 28 0" fill="none" stroke-width="7"/></svg>'};
+  var SHORT={t:'2–3',e1:'3–4',e2:'4–5'};
+  function tile(r){
+    var ic=ICONS[['Sorting','Circle time'].filter(function(t){return r.types.indexOf(t)>-1;})[0]]||ICONS['default'];
+    return '<button type="button" class="tile" data-act="'+slug(r)+'" aria-haspopup="dialog">'+
+      '<span class="thumb">'+(r.img?'<img src="'+(r.thumb||r.img)+'" alt="" loading="lazy">':'<span class="ph">'+ic+'</span>')+
+        (r.tested?'<span class="t-badge">'+CHECK+'Tested</span>':'')+'</span>'+
+      '<span class="tile-body"><span class="tile-title">'+esc(r.title)+'</span>'+
+        '<span class="tile-sum">'+esc(r.overview)+'</span>'+
+        '<span class="mini"><span class="ages">Ages '+r.ages.map(function(a){return SHORT[a];}).join(' · ')+'</span>'+(r.eal?'<span>EAL-friendly</span>':'')+(r.downloads?'<span>Printable</span>':'')+'</span>'+
+      '</span></button>';
+  }
+  var current='all', tag='all';
+  var BASE=['Game','Circle time','Station','Matching','Sorting','Slideshow','Provocation','Symbolic play','Learning space','Outdoor','Printable','EAL-friendly','Classroom tested'];
+  function hasTag(r,t){
+    if(t==='all')return true;
+    if(t==='EAL-friendly')return !!r.eal;
+    if(t==='Classroom tested')return !!r.tested;
+    return r.types.indexOf(t)>-1||r.links.indexOf(t)>-1;
+  }
+  function renderTypes(){
+    var chips=['all'].concat(BASE);
+    if(tag!=='all'&&chips.indexOf(tag)<0)chips.push(tag);
+    document.getElementById('type-filters').innerHTML='<span>Type of activity:</span>'+chips.map(function(t){
+      return '<button type="button" data-tag="'+esc(t)+'" aria-pressed="'+(t===tag)+'">'+(t==='all'?'All activities':esc(t))+'</button>';
+    }).join('');
+  }
+  function setAge(a){
+    current=a;
+    document.querySelectorAll('#age-filters button').forEach(function(x){x.setAttribute('aria-pressed',x.getAttribute('data-age')===a?'true':'false');});
+  }
+  var theme='who-we-are', mode='theme', viewHash='who-we-are';
+  var AGEPAGES={'toddlers':{a:'t',name:'Toddlers · 2–3',c:'--t-where',desc:'Every activity suited to toddlers, from all six themes and the Language Den. Short, sensory and full of repetition, with plenty of adult support.'},
+    'early-years-1':{a:'e1',name:'Early Years 1 · 3–4',c:'--t-world',desc:'Every activity suited to three- and four-year-olds, from all six themes and the Language Den. Hands-on exploring, circle-time games and first questions.'},
+    'early-years-2':{a:'e2',name:'Early Years 2 · 4–5',c:'--t-organize',desc:'Every activity suited to four- and five-year-olds, from all six themes and the Language Den. Longer investigations, sharing ideas and reflecting together.'}};
+  var AGEHASH={t:'toddlers',e1:'early-years-1',e2:'early-years-2'};
+  function renderAge(){
+    renderTypes();
+    var html='', any=false;
+    Object.keys(THEMES).forEach(function(id){
+      var T=THEMES[id];
+      var list=RES.filter(function(r){return r.theme===id&&r.ages.indexOf(current)>-1&&hasTag(r,tag);});
+      if(!list.length)return; any=true;
+      html+='<section class="unit" style="--tc:var('+T.c+')"><div class="unit-head"><span class="eyebrow">'+(T.kind==='lang'?'Language':'Theme')+'</span><h2>'+esc(T.name)+'</h2><a class="open-theme" href="#'+id+'">Open '+esc(T.name)+' →</a></div><div class="tile-grid">'+list.map(tile).join('')+'</div></section>';
+    });
+    if(!any)html='<p class="empty">No activities match these choices yet. More are on the way.</p>';
+    document.getElementById('units').innerHTML=html;
+    document.getElementById('soon').innerHTML='';
+  }
+  function openAge(h){
+    var A=AGEPAGES[h]; mode='age'; viewHash=h; tag='all'; setAge(A.a);
+    var v=document.getElementById('theme-view'); v.style.setProperty('--tc','var('+A.c+')');
+    document.getElementById('t-title').textContent=A.name;
+    document.getElementById('t-crumb').textContent=A.name;
+    var ch=document.getElementById('t-crumb-home'); ch.textContent='Browse by age'; ch.setAttribute('href','#ages');
+    document.getElementById('t-desc').textContent=A.desc;
+    document.getElementById('age-filters').hidden=true;
+    document.title=A.name+' · The Inquiry Den';
+    renderAge();
+  }
+  function rerender(){ if(mode==='age')renderAge(); else render(); }
+  function render(){
+    renderTypes();
+    var T=THEMES[theme], filtered=current!=='all'||tag!=='all', html='', any=false;
+    T.units.forEach(function(u){
+      var all=RES.filter(function(r){return r.theme===theme&&r.unit===u.id;});
+      var list=all.filter(function(r){return (current==='all'||r.ages.indexOf(current)>-1)&&hasTag(r,tag);});
+      if(filtered&&!list.length)return;
+      if(list.length)any=true;
+      html+='<section class="unit"><div class="unit-head">'+(T.kind==='lang'?'<span class="eyebrow">Language goal</span><h2>'+esc(u.name)+'</h2><p class="goal-desc">'+esc(u.desc)+'</p>':'<span class="eyebrow">Unit idea · '+esc(u.parent)+'</span><h2>'+esc(u.name)+'</h2>'+
+        '<p class="central"><small>Central idea</small>'+esc(u.central)+'</p>')+
+        (u.alts&&u.alts.length?'<details class="alt-ideas"><summary>Other ways to frame this unit</summary><ul>'+u.alts.map(function(x){return '<li><b>'+esc(x[0])+':</b> '+esc(x[1])+'</li>';}).join('')+'</ul></details>':'')+
+        '</div><div class="tile-grid">'+(list.length?list.map(tile).join(''):'<p class="unit-empty">Activities for this unit are on the way.</p>')+'</div></section>';
+    });
+    if(T.kind==='lang'){
+      var cross=RES.filter(function(r){return r.theme!==theme&&r.eal&&(current==='all'||r.ages.indexOf(current)>-1)&&hasTag(r,tag);});
+      if(cross.length){any=true;html+='<section class="unit"><div class="unit-head"><span class="eyebrow">From the six themes</span><h2>Inquiry activities that work for English learners</h2><p class="goal-desc">These activities sit in the themes but are marked EAL-friendly.</p></div><div class="tile-grid">'+cross.map(tile).join('')+'</div></section>';}
+      html+='<section class="unit"><a class="tips-link" href="#english-learners"><span class="eyebrow">Start here</span><b>13 tips for inquiry with young English learners</b><span>Show it instead of saying it, pictures for rules, sentence frames and more →</span></a></section>';
+    }
+    if(filtered&&!any)html='<p class="empty">No activities match these choices yet. More are on the way.</p>';
+    document.getElementById('units').innerHTML=html;
+    document.getElementById('soon').innerHTML=T.soon.map(function(x){return '<div><span class="eyebrow">Coming soon</span><h3>'+esc(x[0])+'</h3><p>'+esc(x[1])+'</p></div>';}).join('');
+  }
+  function openTheme(id){
+    theme=id; mode='theme'; viewHash=id; current='all'; tag='all'; setAge('all');
+    document.getElementById('age-filters').hidden=false;
+    var T=THEMES[id], v=document.getElementById('theme-view');
+    v.style.setProperty('--tc','var('+T.c+')');
+    document.getElementById('t-title').textContent=T.name;
+    document.getElementById('t-crumb').textContent=T.name;
+    var ch=document.getElementById('t-crumb-home'); ch.textContent=T.kind==='lang'?'Home':'Six themes'; ch.setAttribute('href',T.kind==='lang'?'#home':'#themes');
+    document.getElementById('t-desc').textContent=T.desc;
+    document.title=T.name+' · The Inquiry Den';
+    render();
+  }
+  document.getElementById('age-filters').addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;setAge(b.getAttribute('data-age'));render();
+  });
+  document.getElementById('type-filters').addEventListener('click',function(e){
+    var b=e.target.closest('button');if(!b)return;tag=b.getAttribute('data-tag');rerender();
+  });
+  var dlg=document.getElementById('act-dialog'), dlgBody=document.getElementById('act-body');
+  var TOPICS=[]; RES.forEach(function(r){(r.topics||[]).forEach(function(t){if(TOPICS.indexOf(t)<0)TOPICS.push(t);});}); TOPICS.sort();
+  var query='', topic='';
+  function norm(x){return String(x).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/[’']/g,'');}
+  function hay(r){var T=THEMES[r.theme],u=unitOf(r);return norm([r.title,r.overview,T.name,u?u.name:'',(r.topics||[]).join(' '),r.types.join(' '),(r.links||[]).join(' '),r.lang?r.lang.words.join(' ')+' '+(r.lang.frames||[]).join(' '):'',r.materials,(r.lp||[]).join(' ')].join(' '));}
+  function runSearch(){
+    var terms=norm(query).split(/\s+/).filter(Boolean);
+    var list=RES.filter(function(r){var h=hay(r);return (!topic||(r.topics||[]).indexOf(topic)>-1)&&terms.every(function(t){return h.indexOf(t)>-1;});});
+    document.getElementById('topic-chips').innerHTML=TOPICS.map(function(t){return '<button type="button" data-topic="'+esc(t)+'" aria-pressed="'+(t===topic)+'">'+esc(t)+'</button>';}).join('');
+    var label=(query?'“'+query+'”':'')+(query&&topic?' in ':'')+(topic?topic:'');
+    document.getElementById('result-count').textContent=(!query&&!topic)?'All '+list.length+' activities':(list.length?list.length+' activit'+(list.length===1?'y':'ies')+' for '+label:'No activities for '+label+' yet. Try another word, or browse a topic.');
+    document.getElementById('search-results').innerHTML=list.map(function(r){return tile(r).replace('class="tile"','class="tile" style="--tc:var('+THEMES[r.theme].c+')"');}).join('');
+  }
+  function openSearch(){
+    mode='search'; viewHash='search';
+    document.getElementById('q').value=query; document.title='Search · The Inquiry Den'; runSearch();
+  }
+  document.getElementById('search-form').addEventListener('submit',function(e){e.preventDefault();query=document.getElementById('q').value.trim();runSearch();});
+  document.getElementById('q').addEventListener('input',function(){query=this.value.trim();runSearch();});
+  document.getElementById('home-search').addEventListener('submit',function(e){e.preventDefault();query=document.getElementById('hq').value.trim();topic='';if(location.hash==='#search')route();else location.hash='search';});
+  document.getElementById('topic-chips').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var t=b.getAttribute('data-topic');topic=(topic===t?'':t);runSearch();});
+  document.getElementById('search-results').addEventListener('click',function(e){var t=e.target.closest('.tile');if(!t)return;lastAct=t.getAttribute('data-act');var r=RES.filter(function(x){return slug(x)===lastAct;})[0];if(r)openAct(r,true);});
+  function openAct(r,fromClick){
+    if(mode==='theme'&&theme!==r.theme)openTheme(r.theme);
+    dlg.style.setProperty('--tc','var('+THEMES[r.theme].c+')');
+    dlgBody.innerHTML=card(r,current,true);
+    if(!dlg.open){ if(dlg.showModal)dlg.showModal(); else dlg.setAttribute('open',''); }
+    dlgBody.scrollTop=0; dlg.scrollTop=0;
+    try{history.replaceState(null,'','#'+slug(r));}catch(e){}
+    document.title=r.title+' · The Inquiry Den';
+  }
+  function closeAct(){
+    if(dlg.open){ if(dlg.close)dlg.close(); else dlg.removeAttribute('open'); }
+  }
+  dlg.addEventListener('close',function(){
+    try{history.replaceState(null,'','#'+viewHash);}catch(e){}
+    document.title=(mode==='age'?AGEPAGES[viewHash].name:mode==='search'?'Search':THEMES[theme].name)+' · The Inquiry Den';
+    var t=document.querySelector('.tile[data-act="'+lastAct+'"]'); if(t)t.focus();
+  });
+  dlg.addEventListener('click',function(e){ if(e.target===dlg)closeAct(); });
+  document.getElementById('act-close').addEventListener('click',closeAct);
+  var lastAct='';
+  document.getElementById('units').addEventListener('click',function(e){
+    var t=e.target.closest('.tile');if(!t)return;
+    lastAct=t.getAttribute('data-act');
+    var r=RES.filter(function(x){return slug(x)===lastAct;})[0]; if(r)openAct(r,true);
+  });
+  dlg.addEventListener('click',function(e){
+    var b=e.target.closest('.tags button');if(!b)return;
+    closeAct();
+    if(mode==='search'){query=b.textContent;topic='';document.getElementById('q').value=query;runSearch();return;}
+    if(b.hasAttribute('data-age')){ if(mode==='age'){location.hash=AGEHASH[b.getAttribute('data-age')];return;} setAge(b.getAttribute('data-age')); } else tag=b.getAttribute('data-tag');
+    rerender();document.getElementById('type-filters').scrollIntoView({behavior:'smooth',block:'center'});
+  });
+  var dlCap=null;
+  try{if(window.claude&&window.claude.use)window.claude.use('downloads').then(function(d){dlCap=d;}).catch(function(){});}catch(e){}
+  dlg.addEventListener('click',function(e){
+    var a=e.target.closest('a.dl[data-dl]');if(!a||!dlCap)return;
+    e.preventDefault();
+    var msg=a.closest('.dls').querySelector('.dl-msg'), f=a.getAttribute('data-dl');
+    msg.textContent='Preparing '+f.split('/').pop()+'…';
+    fetch(f).then(function(r){if(!r.ok)throw new Error('fetch');return r.blob();})
+      .then(function(blob){return dlCap.save({filename:f.split('/').pop(),data:blob});})
+      .then(function(){msg.textContent='Saved.';})
+      .catch(function(err){msg.textContent=(err&&err.code==='declined')?'Download cancelled.':'This file can’t be downloaded here. Try again later.';});
+  });
+  function route(){
+    var h=location.hash.replace('#','');
+    var act=RES.filter(function(x){return slug(x)===h;})[0];
+    if(act){ h=act.theme; }
+    var isSearch=h==='search', isAbout=h==='about', isRac=h==='raccoons';
+    if(act&&mode==='search'&&!document.getElementById('search-view').hidden){ lastAct=slug(act); openAct(act); return; }
+    var isAge=!act&&!!AGEPAGES[h];
+    if(act&&mode==='age'&&viewHash&&AGEPAGES[viewHash]&&act.ages.indexOf(AGEPAGES[viewHash].a)>-1&&!document.getElementById('theme-view').hidden){ lastAct=slug(act); openAct(act); return; }
+    var isTheme=!!THEMES[h]||isAge, eal=h==='english-learners';
+    if(!act&&dlg.open)closeAct();
+    if(isAge)openAge(h); else if(isTheme)openTheme(h); else if(!isSearch&&!isAbout&&!isRac&&!act)mode='home'; else document.title=eal?'Inquiry with young English learners · The Inquiry Den':'The Inquiry Den';
+    document.getElementById('theme-view').hidden=!isTheme;
+    document.getElementById('eal-view').hidden=!eal;
+    document.getElementById('search-view').hidden=!isSearch;
+    document.getElementById('about-view').hidden=!isAbout;
+    if(isAbout)document.title='About me · The Inquiry Den';
+    document.getElementById('raccoon-view').hidden=!isRac;
+    if(isRac)document.title='Two raccoons · The Inquiry Den';
+    if(isSearch)openSearch();
+    document.getElementById('home-view').hidden=isTheme||eal||isSearch||isAbout||isRac;
+    if(act){ lastAct=slug(act); openAct(act); }
+    if(isTheme||eal||isSearch||isAbout||isRac){window.scrollTo(0,0);}
+    else if(h&&h!=='home'){var el=document.getElementById(h);if(el)el.scrollIntoView();}
+    else{window.scrollTo(0,0);}
+  }
+  document.getElementById('to-contact').addEventListener('click',function(e){e.preventDefault();document.getElementById('about-contact').scrollIntoView({behavior:'smooth',block:'start'});});
+  window.addEventListener('hashchange',route);
+  route();
+})();
+</script>
+<script>
+(function(){
+  var root=document.documentElement;
+  try{var saved=localStorage.getItem('den-theme');if(saved==='dark'||saved==='light')root.setAttribute('data-theme',saved);}catch(e){}
+  if(!root.getAttribute('data-theme'))root.setAttribute('data-theme','light');
+  document.getElementById('mode').addEventListener('click',function(){
+    var cur=root.getAttribute('data-theme');
+    if(!cur){cur=window.matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light';}
+    var next=cur==='dark'?'light':'dark';
+    root.setAttribute('data-theme',next);
+    try{localStorage.setItem('den-theme',next);}catch(e){}
+  });
+})();
+</script>
+
+</body></html>
